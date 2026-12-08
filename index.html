@@ -59,26 +59,26 @@
     }
 
     .intro {
-      min-height: 430px;
+      min-height: 490px;
       position: relative;
     }
 
     h1 {
-  font-size: clamp(58px, 11vw, 150px);
-  line-height: 1.02;
-  letter-spacing: -0.065em;
-  font-weight: 700;
-  max-width: 1000px;
-}
+      font-size: clamp(58px, 11vw, 150px);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      font-weight: 700;
+      max-width: 1100px;
+    }
 
-h1 span {
-  color: #244BFF;
-}
+    h1 span {
+      color: #244BFF;
+    }
 
     .intro-text {
       max-width: 340px;
       margin-left: 52%;
-      margin-top: 45px;
+      margin-top: 40px;
       font-size: 15px;
       line-height: 1.6;
     }
@@ -87,56 +87,93 @@ h1 span {
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 1.5px;
-      margin-bottom: 25px;
+      margin-bottom: 35px;
     }
 
     .work {
-      margin-top: 100px;
+      margin-top: 80px;
     }
 
     .project {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 50px;
-      align-items: center;
+      margin-bottom: 150px;
     }
 
-    .project-image {
-      width: 100%;
-      height: 440px;
-      background: #E8E7E1;
+    .project-top {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #999;
-      font-size: 12px;
-    }
-
-    .project-info {
-      padding: 30px 0;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 20px;
     }
 
     .project-number {
       color: #244BFF;
       font-size: 12px;
-      margin-bottom: 25px;
+      letter-spacing: 1px;
+    }
+
+    .project-category {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      background: #E8E7E1;
+    }
+
+    .project-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .project-image:hover img {
+      transform: scale(1.025);
+    }
+
+    .project-01 .project-image {
+      width: 72%;
+      aspect-ratio: 1.5 / 1;
+    }
+
+    .project-01 .project-info {
+      width: 45%;
+      margin-left: 55%;
+      margin-top: 25px;
+    }
+
+    .project-02 .project-image {
+      width: 65%;
+      aspect-ratio: 1.2 / 1;
+      margin-left: 35%;
+    }
+
+    .project-02 .project-info {
+      width: 50%;
+      margin-top: 25px;
     }
 
     .project-info h2 {
-      font-size: clamp(32px, 4vw, 55px);
+      font-size: clamp(30px, 4vw, 55px);
       line-height: 1;
       letter-spacing: -2px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .project-info p {
       font-size: 14px;
       line-height: 1.6;
-      max-width: 330px;
+      max-width: 380px;
     }
 
     .project-meta {
-      margin-top: 30px;
+      margin-top: 25px;
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 1px;
@@ -167,7 +204,7 @@ h1 span {
       }
 
       .intro {
-        min-height: 380px;
+        min-height: 400px;
       }
 
       h1 {
@@ -176,25 +213,44 @@ h1 span {
 
       .intro-text {
         margin-left: 20%;
-        margin-top: 40px;
+        margin-top: 35px;
         font-size: 14px;
       }
 
-      .project {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .project-image {
-        height: 300px;
-      }
-
       .work {
-        margin-top: 60px;
+        margin-top: 50px;
+      }
+
+      .project {
+        margin-bottom: 90px;
+      }
+
+      .project-01 .project-image,
+      .project-02 .project-image {
+        width: 100%;
+        margin-left: 0;
+        aspect-ratio: 1.2 / 1;
+      }
+
+      .project-01 .project-info,
+      .project-02 .project-info {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 20px;
+      }
+
+      .project-top {
+        gap: 15px;
+      }
+
+      .project-category {
+        text-align: right;
       }
 
       footer {
         padding: 30px 6%;
+        gap: 20px;
+        flex-wrap: wrap;
       }
     }
   </style>
@@ -216,10 +272,10 @@ h1 span {
 
     <section class="intro" id="about">
       <h1>
-  DESIGN<br>
-  <span>THROUGH</span><br>
-  EXPERIMENTATION.
-</h1>
+        Design<br>
+        <span>through</span><br>
+        experimentation
+      </h1>
 
       <p class="intro-text">
         Exploring the possibilities of design through research,
@@ -228,16 +284,21 @@ h1 span {
     </section>
 
     <section class="work" id="work">
-      <p class="section-label">01 / Selected work</p>
 
-      <div class="project">
+      <p class="section-label">Selected work / 2015 — 2019</p>
+
+      <article class="project project-01">
+
+        <div class="project-top">
+          <span class="project-number">01 / 2015</span>
+          <span class="project-category">Fashion · Research · Sustainability</span>
+        </div>
+
         <div class="project-image">
-          Project image
+          <img src="uyuni-cover.jpg" alt="UYUNI — Urban Cycling Wear, fashion project">
         </div>
 
         <div class="project-info">
-          <p class="project-number">01 — 2015</p>
-
           <h2>UYUNI<br>Urban Cycling Wear</h2>
 
           <p>
@@ -247,10 +308,39 @@ h1 span {
           </p>
 
           <p class="project-meta">
-            Fashion design · Research · Sustainability
+            Fashion design · User research · Ergonomics
           </p>
         </div>
-      </div>
+
+      </article>
+
+      <article class="project project-02">
+
+        <div class="project-top">
+          <span class="project-number">02 / 2019</span>
+          <span class="project-category">Footwear · 3D Printing · Material Research</span>
+        </div>
+
+        <div class="project-image">
+          <img src="experimental-footwear-cover.jpg" alt="Experimental Footwear — Design through technological exploration">
+        </div>
+
+        <div class="project-info">
+          <h2>Experimental<br>Footwear</h2>
+
+          <p>
+            Exploring additive manufacturing as a tool for
+            footwear design, product development and
+            textile experimentation.
+          </p>
+
+          <p class="project-meta">
+            Footwear design · 3D printing · Experimentation
+          </p>
+        </div>
+
+      </article>
+
     </section>
 
   </main>
