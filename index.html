@@ -4,84 +4,116 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Elena Cuadrado — Design, research and experimentation.">
+
   <title>Elena Cuadrado — Design & Research</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    body {
-      background: #f5f4ef;
-      color: #171717;
-      font-family: Arial, Helvetica, sans-serif;
+    html {
+      scroll-behavior: smooth;
     }
+
+    body {
+      background: #FFFFFF;
+      color: #171717;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* HEADER */
 
     header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 28px 5%;
-      border-bottom: 1px solid #ccc;
+      padding: 32px 7%;
+      border-bottom: 1px solid #E5E5E5;
     }
 
     .logo {
-      font-size: 15px;
-      font-weight: bold;
-      letter-spacing: 1px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.8px;
+    }
+
+    nav {
+      display: flex;
+      gap: 32px;
     }
 
     nav a {
-      color: inherit;
+      color: #171717;
       text-decoration: none;
-      margin-left: 24px;
       font-size: 12px;
+      font-weight: 500;
       text-transform: uppercase;
       letter-spacing: 1px;
+      transition: color 0.2s ease;
     }
 
+    nav a:hover {
+      color: #254BFF;
+    }
+
+    /* MAIN */
+
     main {
-      padding: 7vh 5% 80px;
+      padding: 10vh 7% 100px;
     }
 
     .intro {
-      font-size: clamp(48px, 10vw, 140px);
-      line-height: 0.88;
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(52px, 10vw, 138px);
+      line-height: 0.92;
       letter-spacing: -0.085em;
-      font-weight: 500;
-      max-width: 1100px;
+      font-weight: 700;
+      max-width: 1150px;
     }
 
     .intro span {
-      color: #244bff;
+      color: #254BFF;
     }
 
     .subtitle {
-      margin-top: 40px;
-      margin-left: 40%;
-      max-width: 390px;
-      font-size: 16px;
-      line-height: 1.5;
+      margin-top: 45px;
+      margin-left: 43%;
+      max-width: 400px;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #555555;
     }
 
+    /* PROJECT */
+
     .project {
-      margin-top: 100px;
+      margin-top: 130px;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 30px;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 50px;
       align-items: end;
     }
 
     .project-placeholder {
-      min-height: 360px;
-      background: #deddd7;
+      min-height: 430px;
+      background: #F1F2F4;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #777;
-      font-size: 13px;
+      color: #777777;
+      font-size: 12px;
+      letter-spacing: 1px;
       text-align: center;
       padding: 20px;
     }
@@ -91,55 +123,101 @@
     }
 
     .project-info h2 {
-      font-size: clamp(32px, 5vw, 64px);
-      font-weight: 400;
-      letter-spacing: -0.06em;
-      margin-bottom: 16px;
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(40px, 5vw, 70px);
+      font-weight: 600;
+      letter-spacing: -0.07em;
+      margin-bottom: 20px;
     }
 
     .project-info p {
       font-size: 14px;
-      line-height: 1.6;
-      max-width: 350px;
+      line-height: 1.8;
+      color: #555555;
+      max-width: 360px;
     }
+
+    .project-category {
+      display: block;
+      margin-bottom: 18px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #254BFF;
+      font-weight: 600;
+    }
+
+    /* FOOTER */
 
     footer {
-      border-top: 1px solid #ccc;
-      padding: 25px 5%;
-      font-size: 12px;
+      border-top: 1px solid #E5E5E5;
+      padding: 28px 7%;
+      font-size: 11px;
+      color: #555555;
       display: flex;
       justify-content: space-between;
+      letter-spacing: 0.5px;
     }
 
+    /* MOBILE */
+
     @media (max-width: 650px) {
+
       header {
+        padding: 24px 6%;
         align-items: flex-start;
-        gap: 20px;
         flex-direction: column;
+        gap: 22px;
+      }
+
+      nav {
+        gap: 22px;
       }
 
       nav a {
-        margin: 0 16px 0 0;
+        font-size: 11px;
+      }
+
+      main {
+        padding: 9vh 6% 70px;
+      }
+
+      .intro {
+        font-size: clamp(48px, 12vw, 76px);
+        letter-spacing: -0.075em;
       }
 
       .subtitle {
-        margin-left: 15%;
+        margin-left: 12%;
+        margin-top: 35px;
+        font-size: 14px;
       }
 
       .project {
         grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 90px;
       }
 
       .project-placeholder {
-        min-height: 260px;
+        min-height: 300px;
+      }
+
+      footer {
+        padding: 24px 6%;
+        gap: 15px;
+        flex-wrap: wrap;
       }
     }
+
   </style>
 </head>
 
 <body>
+
   <header>
     <div class="logo">ELENA CUADRADO</div>
+
     <nav>
       <a href="#work">Work</a>
       <a href="#about">About</a>
@@ -148,7 +226,9 @@
   </header>
 
   <main>
-    <section>
+
+    <section id="about">
+
       <h1 class="intro">
         DESIGN<br>
         <span>THROUGH</span><br>
@@ -159,27 +239,37 @@
         Exploring the possibilities of design through research,
         materials, technology and creative experimentation.
       </p>
+
     </section>
 
     <section class="project" id="work">
+
       <div class="project-placeholder">
         SELECTED PROJECT — IMAGE TO BE ADDED
       </div>
 
       <div class="project-info">
+
+        <span class="project-category">Fashion · Research · 2015</span>
+
         <h2>UYUNI</h2>
+
         <p>
           Urban cycling wear. A research-based fashion project
           exploring the relationship between movement,
           functionality and everyday clothing.
         </p>
+
       </div>
+
     </section>
+
   </main>
 
   <footer id="contact">
     <span>ELENA CUADRADO — DESIGN & RESEARCH</span>
     <span>2026</span>
   </footer>
+
 </body>
 </html>
