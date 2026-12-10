@@ -44,37 +44,43 @@
        HEADER
     ========================= */
 
-    header {
-      width: 100%;
-      padding: 34px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-    }
+   header {
+  width: 100%;
+  padding: 34px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
 
-    .logo {
-      font-size: 19px;
-      font-weight: 700;
-      letter-spacing: -0.7px;
-      white-space: nowrap;
-      flex-shrink: 0;
-      display: inline-block;
-    }
+.logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  display: inline-block;
+  color: #171717;
+  text-decoration: none;
+}
 
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
 
-    nav a:hover {
-      color: #244BFF;
-    }
+nav a {
+  color: #171717;
+  text-decoration: none;
+}
 
+nav a:hover {
+  color: #244BFF;
+}
     /* =========================
        MAIN INTRO
     ========================= */
@@ -553,14 +559,14 @@
 <body>
 
   <header>
-    <a href="/" class="logo">Elena Cuadrado</a>
+  <a href="../" class="logo">Elena Cuadrado</a>
 
-    <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <nav aria-label="Main navigation">
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="../#contact">Contact</a>
+  </nav>
+</header>
 
   <main>
 
