@@ -7,24 +7,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>UYUNI — Urban Cycling Wear | Elena Cuadrado</title>
-  <meta name="description" content="UYUNI is an independent fashion design project by Elena Cuadrado exploring urban cycling wear through user research, ergonomics, textile investigation and contemporary design.">
-  <meta name="author" content="Elena Cuadrado">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="UYUNI is an independent fashion design project exploring urban cycling wear through user research, ergonomics, textile investigation and contemporary aesthetics.">
+
   <link rel="canonical" href="https://elenacuadrado-design.com/uyuni/">
 
   <style>
-    :root {
-      --cream: #F5F4EF;
-      --black: #171717;
-      --blue: #244BFF;
-      --grey: #777;
-      --line: rgba(23, 23, 23, 0.2);
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    :root {
+      --cream: #F5F4EF;
+      --black: #171717;
+      --blue: #244BFF;
     }
 
     html {
@@ -45,486 +42,490 @@
 
     img {
       display: block;
-      width: 100%;
-      height: auto;
+      max-width: 100%;
     }
 
-    .site-header {
-      padding: 25px 4.5%;
+    /* HEADER */
+
+    header {
+      width: 100%;
+      padding: 28px 5%;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
+      align-items: center;
       gap: 30px;
     }
 
     .logo {
       font-size: 15px;
       font-weight: 700;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.3px;
     }
 
-    .header-right {
+    nav {
       display: flex;
-      gap: 35px;
+      align-items: center;
+      gap: 25px;
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
-    .header-right a:hover,
-    .back-link:hover {
+    nav a {
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
       color: var(--blue);
     }
 
+    /* PROJECT INTRO */
+
     .project-intro {
-      padding: 105px 4.5% 65px;
+      padding: 100px 5% 90px;
     }
 
     .eyebrow {
       font-size: 11px;
-      letter-spacing: 1.8px;
       text-transform: uppercase;
-      color: var(--blue);
+      letter-spacing: 1.5px;
       margin-bottom: 25px;
-      font-weight: 700;
     }
 
     h1 {
-      font-size: clamp(65px, 12vw, 175px);
-      line-height: 0.82;
-      letter-spacing: -0.095em;
+      font-size: clamp(60px, 10vw, 150px);
+      line-height: 0.88;
+      letter-spacing: -0.085em;
       font-weight: 700;
-      text-transform: uppercase;
+      max-width: 1100px;
     }
 
     h1 span {
-      display: block;
       color: var(--blue);
     }
 
-    .intro-bottom {
+    .project-subtitle {
+      font-size: clamp(20px, 3vw, 34px);
+      margin-top: 55px;
+      letter-spacing: -1.2px;
+    }
+
+    .intro-grid {
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
       gap: 10%;
-      align-items: end;
       margin-top: 75px;
+      align-items: start;
     }
 
-    .intro-statement {
-      font-size: clamp(21px, 2.4vw, 34px);
-      line-height: 1.2;
-      max-width: 720px;
-      letter-spacing: -1px;
-      font-weight: 600;
+    .intro-copy {
+      max-width: 700px;
     }
 
-    .intro-description {
-      font-size: 14px;
+    .intro-copy p {
+      font-size: 16px;
       line-height: 1.65;
-      max-width: 480px;
+      margin-bottom: 18px;
     }
 
-    .intro-description p {
-      margin-bottom: 15px;
+    .intro-copy .lead {
+      font-size: 21px;
+      line-height: 1.35;
+      font-weight: 700;
+      margin-bottom: 25px;
     }
+
+    .project-details {
+      font-size: 12px;
+      line-height: 1.9;
+      border-top: 1px solid var(--black);
+      padding-top: 15px;
+    }
+
+    .project-details strong {
+      font-weight: 700;
+    }
+
+    /* HERO IMAGE */
 
     .hero-image {
-      padding: 0 4.5%;
+      width: 100%;
+      padding: 0 5%;
     }
 
     .hero-image img {
       width: 100%;
-      max-height: 780px;
-      object-fit: cover;
-      object-position: center;
+      height: auto;
     }
 
-    .project-info {
-      padding: 55px 4.5% 100px;
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 10%;
-      border-bottom: 1px solid var(--line);
-    }
+    /* PROJECT SECTIONS */
 
-    .section-label {
-      font-size: 11px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--blue);
-      font-weight: 700;
-    }
-
-    .metadata {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px 45px;
-      max-width: 750px;
-    }
-
-    .metadata-item {
-      font-size: 13px;
-      line-height: 1.5;
-    }
-
-    .metadata-item strong {
-      display: block;
-      font-size: 10px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-      color: var(--grey);
-    }
-
-    .content-section {
-      padding: 110px 4.5%;
-      border-bottom: 1px solid var(--line);
+    .project-section {
+      padding: 130px 5% 50px;
     }
 
     .section-heading {
       display: grid;
       grid-template-columns: 1fr 2fr;
-      gap: 10%;
-      margin-bottom: 55px;
-    }
-
-    .section-number {
-      font-size: 12px;
-      letter-spacing: 1.5px;
-      color: var(--blue);
-      font-weight: 700;
-    }
-
-    h2 {
-      font-size: clamp(34px, 5vw, 68px);
-      line-height: 0.98;
-      letter-spacing: -0.065em;
-      text-transform: uppercase;
-      max-width: 850px;
-    }
-
-    .section-content {
-      margin-left: 33.3%;
-      max-width: 760px;
-    }
-
-    .section-content p {
-      font-size: 15px;
-      line-height: 1.75;
-      margin-bottom: 20px;
-    }
-
-    .section-content ul {
-      padding-left: 20px;
-      margin: 25px 0;
-    }
-
-    .section-content li {
-      font-size: 14px;
-      line-height: 1.7;
-      margin-bottom: 9px;
-    }
-
-    .concept-image {
-      width: 62%;
-      margin: 70px 0 0 auto;
-    }
-
-    .editorial-section {
-      padding: 110px 4.5%;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .editorial-intro {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 10%;
-      margin-bottom: 55px;
-    }
-
-    .editorial-intro h2 {
-      font-size: clamp(40px, 6vw, 85px);
-    }
-
-    .editorial-intro p {
-      font-size: 15px;
-      line-height: 1.7;
-      margin-top: 25px;
-      max-width: 650px;
-    }
-
-    .editorial-feature {
-      width: 72%;
-      margin: 0 0 100px auto;
-    }
-
-    .look-block {
-      margin-bottom: 100px;
-    }
-
-    .look-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-top: 1px solid var(--line);
-      padding: 15px 0 25px;
-      margin-bottom: 25px;
-    }
-
-    .look-heading h3 {
-      font-size: 13px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    .look-heading span {
-      font-size: 11px;
-      color: var(--grey);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .editorial-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 40px;
+      margin-bottom: 45px;
       align-items: start;
     }
 
-    .editorial-grid img {
+    .section-number {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding-top: 10px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(32px, 5.2vw, 76px);
+      line-height: 0.98;
+      letter-spacing: -0.065em;
+      text-transform: uppercase;
+      max-width: 950px;
+    }
+
+    .section-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8%;
+      align-items: start;
+      margin-left: 33.3%;
+    }
+
+    .section-text {
+      max-width: 560px;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .section-text p {
+      margin-bottom: 18px;
+    }
+
+    .section-text ul {
+      padding-left: 18px;
+      margin: 15px 0 20px;
+    }
+
+    .section-text li {
+      padding-left: 5px;
+      margin-bottom: 9px;
+    }
+
+    .section-image img {
       width: 100%;
       height: auto;
     }
 
-    .editorial-grid img:nth-child(even) {
+    /* FINAL OUTCOME */
+
+    .final-outcome {
+      padding-top: 130px;
+    }
+
+    .final-outcome .section-content {
+      display: block;
+    }
+
+    .final-outcome .section-text {
+      max-width: 700px;
+    }
+
+    /* EDITORIAL GALLERY */
+
+    .editorial-gallery-section {
+      padding: 90px 5% 100px;
+    }
+
+    .gallery-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 35px;
+    }
+
+    .editorial-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: start;
+    }
+
+    .editorial-gallery img {
+      width: 100%;
+      height: auto;
+      border: 0;
+      outline: 0;
+      box-shadow: none;
+    }
+
+    .editorial-gallery img:first-child {
+      grid-column: 1 / -1;
+      width: 76%;
+      margin-left: auto;
+    }
+
+    .editorial-gallery img:nth-child(3n + 2) {
       margin-top: 55px;
     }
 
-    .process-section {
-      padding: 110px 4.5%;
-      border-bottom: 1px solid var(--line);
+    /* TEXTILE RESEARCH */
+
+    .textile-section {
+      padding-top: 120px;
     }
 
-    .process-grid {
+    .textile-gallery {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
       margin-left: 33.3%;
+      align-items: start;
     }
 
-    .process-grid img {
+    .textile-gallery img {
       width: 100%;
       height: auto;
     }
 
-    .textile-section {
-      padding: 110px 4.5%;
-      border-bottom: 1px solid var(--line);
+    .textile-gallery img:nth-child(even) {
+      margin-top: 55px;
     }
 
-    .textile-intro {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 10%;
-      margin-bottom: 55px;
-    }
-
-    .textile-intro h2 {
-      font-size: clamp(35px, 5vw, 65px);
-    }
-
-    .textile-intro p {
-      max-width: 600px;
-      font-size: 15px;
-      line-height: 1.7;
-      margin-top: 25px;
-    }
-
-    .textile-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 15px;
-    }
-
-    .textile-grid img {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-    }
+    /* PRESS */
 
     .press-section {
-      padding: 110px 4.5%;
-      border-bottom: 1px solid var(--line);
+      padding: 140px 5% 120px;
     }
 
-    .press-content {
-      margin-left: 33.3%;
-      max-width: 760px;
+    .press-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 40px;
+    }
+
+    .press-title {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .press-content h2 {
+      font-size: clamp(32px, 5vw, 70px);
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+      margin-bottom: 35px;
     }
 
     .press-content p {
+      max-width: 650px;
       font-size: 15px;
       line-height: 1.7;
       margin-bottom: 20px;
     }
 
-    .press-list {
-      list-style: none;
+    .press-links {
       margin-top: 35px;
+      border-top: 1px solid var(--black);
     }
 
-    .press-list li {
-      border-top: 1px solid var(--line);
-      padding: 16px 0;
-      font-size: 14px;
+    .press-links a {
       display: flex;
       justify-content: space-between;
       gap: 20px;
+      padding: 17px 0;
+      border-bottom: 1px solid rgba(23, 23, 23, 0.35);
+      font-size: 14px;
+      transition: color 0.2s ease;
     }
 
-    .press-list a {
+    .press-links a:hover {
       color: var(--blue);
     }
 
-    .press-list a:hover {
-      text-decoration: underline;
-    }
-
-    .closing {
-      padding: 90px 4.5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-    }
-
-    .closing h2 {
-      font-size: clamp(40px, 7vw, 100px);
-      max-width: 700px;
-    }
-
-    .back-link {
+    .press-links span:last-child {
       font-size: 11px;
-      letter-spacing: 1px;
       text-transform: uppercase;
-      white-space: nowrap;
+      letter-spacing: 1px;
     }
+
+    /* FOOTER */
 
     footer {
-      padding: 25px 4.5%;
-      border-top: 1px solid var(--line);
+      padding: 30px 5%;
+      border-top: 1px solid rgba(23, 23, 23, 0.3);
       display: flex;
       justify-content: space-between;
       gap: 20px;
-      font-size: 10px;
-      letter-spacing: 1px;
+      font-size: 11px;
       text-transform: uppercase;
+      letter-spacing: 1px;
     }
 
-    @media (max-width: 700px) {
-      .site-header {
-        padding: 20px 5%;
-      }
+    footer a:hover {
+      color: var(--blue);
+    }
 
-      .header-right {
-        gap: 15px;
-        font-size: 10px;
-      }
+    /* TABLET */
 
-      .project-intro {
-        padding: 85px 5% 45px;
-      }
-
-      h1 {
-        font-size: clamp(55px, 15vw, 100px);
-      }
-
-      .intro-bottom,
-      .project-info,
-      .section-heading,
-      .editorial-intro,
-      .textile-intro {
+    @media (max-width: 900px) {
+      .intro-grid {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 40px;
       }
 
-      .intro-bottom {
-        margin-top: 45px;
+      .section-content {
+        margin-left: 20%;
+        grid-template-columns: 1fr 1fr;
+        gap: 5%;
       }
 
-      .hero-image {
-        padding: 0 5%;
+      .textile-gallery {
+        margin-left: 20%;
       }
 
-      .project-info,
-      .content-section,
-      .editorial-section,
-      .process-section,
-      .textile-section,
-      .press-section {
-        padding: 70px 5%;
+      .section-heading {
+        grid-template-columns: 1fr 2fr;
       }
+    }
 
-      .metadata {
-        gap: 20px;
-      }
+    /* MOBILE */
 
-      .section-content,
-      .process-grid,
-      .press-content {
-        margin-left: 0;
-      }
-
-      .concept-image,
-      .editorial-feature {
-        width: 100%;
-        margin-top: 45px;
-      }
-
-      .editorial-grid {
-        gap: 10px;
-      }
-
-      .editorial-grid img:nth-child(even) {
-        margin-top: 25px;
-      }
-
-      .look-block {
-        margin-bottom: 65px;
-      }
-
-      .textile-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-
-      .press-list li {
-        font-size: 12px;
-      }
-
-      .closing {
-        padding: 70px 5%;
-        flex-direction: column;
+    @media (max-width: 700px) {
+      header {
+        padding: 22px 5%;
         align-items: flex-start;
       }
 
+      nav {
+        gap: 13px;
+        font-size: 9px;
+      }
+
+      .project-intro {
+        padding-top: 75px;
+        padding-bottom: 60px;
+      }
+
+      h1 {
+        font-size: clamp(38px, 10vw, 66px);
+        line-height: 0.92;
+      }
+
+      .project-subtitle {
+        margin-top: 35px;
+      }
+
+      .intro-grid {
+        margin-top: 45px;
+      }
+
+      .intro-copy p {
+        font-size: 14px;
+      }
+
+      .intro-copy .lead {
+        font-size: 18px;
+      }
+
+      .project-section {
+        padding-top: 90px;
+      }
+
+      .section-heading {
+        display: block;
+        margin-bottom: 30px;
+      }
+
+      .section-number {
+        margin-bottom: 20px;
+      }
+
+      .section-heading h2 {
+        font-size: clamp(34px, 8vw, 54px);
+      }
+
+      .section-content {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin-left: 0;
+      }
+
+      .section-text {
+        font-size: 14px;
+      }
+
+      .section-image {
+        width: 100%;
+      }
+
+      .editorial-gallery-section {
+        padding-top: 60px;
+      }
+
+      .editorial-gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .editorial-gallery img:first-child {
+        grid-column: auto;
+        width: 100%;
+      }
+
+      .editorial-gallery img:nth-child(3n + 2) {
+        margin-top: 0;
+      }
+
+      .textile-gallery {
+        grid-template-columns: 1fr;
+        margin-left: 0;
+        gap: 15px;
+      }
+
+      .textile-gallery img:nth-child(even) {
+        margin-top: 0;
+      }
+
+      .press-grid {
+        display: block;
+      }
+
+      .press-title {
+        margin-bottom: 25px;
+      }
+
+      .press-content h2 {
+        font-size: 42px;
+      }
+
+      .press-links a {
+        font-size: 12px;
+      }
+
       footer {
-        padding: 20px 5%;
-        flex-wrap: wrap;
+        flex-direction: column;
+        font-size: 10px;
       }
     }
 
     @media (max-width: 380px) {
-      .site-header {
+      header {
         flex-wrap: wrap;
       }
 
-      .header-right {
+      nav {
         width: 100%;
+        justify-content: flex-start;
       }
 
-      .metadata {
-        grid-template-columns: 1fr;
+      h1 {
+        font-size: 36px;
       }
     }
   </style>
@@ -532,300 +533,336 @@
 
 <body>
 
-  <header class="site-header">
+  <header>
     <a class="logo" href="../index.html">ELENA CUADRADO</a>
 
-    <nav class="header-right">
-      <a href="../index.html">Selected Work</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../index.html#work">Selected Work</a>
       <a href="../index.html#about">About</a>
       <a href="../index.html#contact">Contact</a>
+      <a href="../index.html">EN</a>
+      <a href="../es/index.html">ES</a>
     </nav>
   </header>
 
   <main>
 
+    <!-- PROJECT INTRO -->
+
     <section class="project-intro">
-      <p class="eyebrow">Independent project / 2015</p>
+      <div class="eyebrow">Selected Project / 2015</div>
 
       <h1>
-        UYUNI
-        <span>Urban</span>
-        Cycling Wear
+        UYUNI<span>.</span>
       </h1>
 
-      <div class="intro-bottom">
-        <p class="intro-statement">
-          Rethinking urban cycling wear through ergonomics, functionality and contemporary aesthetics.
-        </p>
+      <div class="project-subtitle">Urban Cycling Wear</div>
 
-        <div class="intro-description">
+      <div class="intro-grid">
+
+        <div class="intro-copy">
+          <p class="lead">
+            Rethinking urban cycling wear through ergonomics, functionality and contemporary aesthetics.
+          </p>
+
           <p>
             UYUNI is an independent fashion design project exploring the relationship between urban mobility, clothing and contemporary lifestyles.
           </p>
+
           <p>
             Born from the designer's own experience as an urban cyclist, the project addresses the gap between conventional sportswear and everyday clothing. For people who use bicycles as their daily means of transport, getting dressed involves balancing functionality, comfort and aesthetics.
           </p>
+
           <p>
             UYUNI proposes an alternative: garments designed to move seamlessly between cycling, working and everyday activities, without compromising either performance or personal style.
           </p>
         </div>
+
+        <div class="project-details">
+          <p><strong>Project:</strong> Master's Degree Final Project</p>
+          <p><strong>Year:</strong> 2015</p>
+          <p><strong>Author:</strong> Elena Cuadrado</p>
+          <p><strong>Photography:</strong> Beatriz Tafaner</p>
+          <p><strong>Scope:</strong> Concept, Research, Design, Pattern Making and Garment Construction</p>
+        </div>
+
       </div>
     </section>
+
+    <!-- COVER -->
 
     <section class="hero-image">
-      <img src="01-uyuni-cover.jpg" alt="UYUNI urban cycling wear collection, editorial cover">
+      <img src="01-uyuni-cover.jpg" alt="UYUNI urban cycling wear collection">
     </section>
 
-    <section class="project-info">
-      <p class="section-label">Project information</p>
+    <!-- 01 CONCEPT -->
 
-      <div class="metadata">
-        <div class="metadata-item">
-          <strong>Project</strong>
-          Master's Degree Final Project
-        </div>
-        <div class="metadata-item">
-          <strong>Year</strong>
-          2015
-        </div>
-        <div class="metadata-item">
-          <strong>Author</strong>
-          Elena Cuadrado
-        </div>
-        <div class="metadata-item">
-          <strong>Photography</strong>
-          Beatriz Tafaner
-        </div>
-        <div class="metadata-item">
-          <strong>Scope</strong>
-          Concept, Research, Design, Pattern Making and Garment Construction
-        </div>
-      </div>
-    </section>
+    <section class="project-section">
 
-    <section class="content-section">
       <div class="section-heading">
-        <p class="section-number">01 / CONCEPT</p>
+        <div class="section-number">01 / Concept</div>
         <h2>Clothing for a hybrid lifestyle.</h2>
       </div>
 
       <div class="section-content">
-        <p>
-          Contemporary urban lifestyles are increasingly hybrid. The same person may cycle to work, spend the day in a professional environment and continue with social or leisure activities without changing clothes.
-        </p>
-        <p>
-          UYUNI explores how clothing can adapt to this continuous transition between activities.
-        </p>
-        <p>
-          The project's conceptual identity takes inspiration from the Salar de Uyuni in Bolivia. Its vast reflective landscape informs the first collection's predominantly white palette and the exploration of reflective materials and light.
-        </p>
-        <p>
-          The objective was to bring together the technical requirements of sportswear and the aesthetic language of contemporary urban clothing.
-        </p>
-      </div>
-            <div class="concept-image">
-        <img src="02-editorial-01.jpg" alt="UYUNI collection, urban clothing for a hybrid lifestyle">
+
+        <div class="section-text">
+          <p>
+            Contemporary urban lifestyles are increasingly hybrid. The same person may cycle to work, spend the day in a professional environment and continue with social or leisure activities without changing clothes.
+          </p>
+
+          <p>
+            UYUNI explores how clothing can adapt to this continuous transition between activities.
+          </p>
+
+          <p>
+            The project's conceptual identity takes inspiration from the Salar de Uyuni in Bolivia. Its vast reflective landscape informs the first collection's predominantly white palette and the exploration of reflective materials and light.
+          </p>
+
+          <p>
+            The objective was to bring together the technical requirements of sportswear and the aesthetic language of contemporary urban clothing.
+          </p>
+        </div>
+
+        <div class="section-image">
+          <img src="02-editorial-01.jpg" alt="UYUNI collection editorial photograph">
+        </div>
+
       </div>
     </section>
 
-    <section class="content-section">
+    <!-- 02 RESEARCH -->
+
+    <section class="project-section">
+
       <div class="section-heading">
-        <p class="section-number">02 / RESEARCH</p>
+        <div class="section-number">02 / Research</div>
         <h2>Understanding the user, the body and the materials.</h2>
       </div>
 
       <div class="section-content">
-        <p>
-          The research phase combined user interviews, ergonomic studies, market research and textile investigation.
-        </p>
-        <p>
-          Interviews were conducted with urban cyclists who regularly used bicycles for commuting, through online cycling communities and face-to-face conversations.
-        </p>
-        <p>
-          An anatomical and ergonomic study examined the body's joints, musculature and movements while cycling, identifying opportunities to improve garment comfort and freedom of movement.
-        </p>
-        <p>
-          Textile research explored technical and natural fabrics, including reflective and water-repellent properties, with particular attention to breathability and material performance.
-        </p>
-        <p>
-          The project also investigated material choices and design strategies aimed at reducing environmental impact and extending garment lifespan.
-        </p>
-      </div>
 
-       
+        <div class="section-text">
+          <p>
+            The research phase combined user interviews, ergonomic studies, market research and textile investigation.
+          </p>
 
-      <div class="concept-image">
-        <img src="09-sketches-01.jpg" alt="UYUNI research sketches exploring the user, body and garment ergonomics">
+          <p>
+            Interviews were conducted with urban cyclists who regularly used bicycles for commuting, through online cycling communities and face-to-face conversations.
+          </p>
+
+          <p>
+            An anatomical and ergonomic study examined the body's joints, musculature and movements while cycling, identifying opportunities to improve garment comfort and freedom of movement.
+          </p>
+
+          <p>
+            Textile research explored technical and natural fabrics, including reflective and water-repellent properties, with particular attention to breathability and material performance.
+          </p>
+
+          <p>
+            The project also investigated material choices and design strategies aimed at reducing environmental impact and extending garment lifespan.
+          </p>
+        </div>
+
+        <div class="section-image">
+          <img src="09-sketches-01.jpg" alt="UYUNI research and design sketches">
+        </div>
+
       </div>
     </section>
 
-    <section class="content-section">
+    <!-- 03 DESIGN PROCESS -->
+
+    <section class="project-section">
+
       <div class="section-heading">
-        <p class="section-number">03 / DESIGN PROCESS</p>
+        <div class="section-number">03 / Design Process</div>
         <h2>Translating research into functional garments.</h2>
       </div>
 
       <div class="section-content">
-        <p>
-          The design process translated user needs and ergonomic research into garment construction, pattern development and functional details.
-        </p>
 
-        <ul>
-          <li>Ergonomic silhouettes adapted to cycling movements.</li>
-          <li>Strategically positioned pockets for quick and easy access.</li>
-          <li>Functional solutions for carrying everyday objects such as U-locks, headphones and water bottles.</li>
-          <li>Textile choices balancing comfort, breathability and protection.</li>
-        </ul>
+        <div class="section-text">
+          <p>
+            The design process translated user needs and ergonomic research into garment construction, pattern development and functional details.
+          </p>
 
-        <p>
-          Garment prototypes were individually developed and constructed by the designer, then tested on a model and during actual cycling movement.
-        </p>
-        <p>
-          These tests allowed the garments' fit, mobility and functional details to be evaluated in relation to their intended use.
-        </p>
-      </div>
+          <ul>
+            <li>Ergonomic silhouettes adapted to cycling movements.</li>
+            <li>Strategically positioned pockets for quick and easy access.</li>
+            <li>Functional solutions for carrying everyday objects such as U-locks, headphones and water bottles.</li>
+            <li>Textile choices balancing comfort, breathability and protection.</li>
+          </ul>
 
-      <div class="concept-image">
-        <img src="10-sketches-02.jpg" alt="UYUNI sketches showing the development of functional garments">
+          <p>
+            Garment prototypes were individually developed and constructed by the designer, then tested on a model and during actual cycling movement.
+          </p>
+
+          <p>
+            These tests allowed the garments' fit, mobility and functional details to be evaluated in relation to their intended use.
+          </p>
+        </div>
+
+        <div class="section-image">
+          <img src="10-sketches-02.jpg" alt="UYUNI garment development sketches">
+        </div>
+
       </div>
     </section>
 
-    <section class="editorial-section">
-      <div class="editorial-intro">
-        <p class="section-number">04 / FINAL OUTCOME</p>
-        <div>
-          <h2>Urban mobility, reimagined.</h2>
+    <!-- 04 FINAL OUTCOME -->
+
+    <section class="project-section final-outcome">
+
+      <div class="section-heading">
+        <div class="section-number">04 / Final Outcome</div>
+        <h2>Urban mobility, reimagined.</h2>
+      </div>
+
+      <div class="section-content">
+
+        <div class="section-text">
           <p>
             The first UYUNI collection translates the research into a series of contemporary garments designed for everyday urban mobility.
           </p>
+
           <p>
             A predominantly white palette, minimalist silhouettes and functional details establish a distinctive visual identity, balancing technical performance with an understated urban aesthetic.
           </p>
+
           <p>
             The collection was photographed in collaboration with Beatriz Tafaner, exploring the relationship between clothing, urban architecture and cycling culture.
           </p>
         </div>
+
       </div>
-
-      <div class="editorial-feature">
-        <img src="03-editorial-02.jpg" alt="UYUNI collection, editorial image">
-      </div>
-
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 01</h3>
-          <span>Editorial series / 01–04</span>
-        </div>
-
-        <div class="editorial-grid">
-          <img src="05-editorial-04.jpg" alt="UYUNI collection, look 1 editorial composition 1">
-          <img src="06-editorial-05.jpg" alt="UYUNI collection, look 1 editorial composition 2">
-          <img src="07-editorial-06.jpg" alt="UYUNI collection, look 1 editorial composition 3">
-          <img src="08-editorial-07.jpg" alt="UYUNI collection, look 1 editorial composition 4">
-        </div>
-      </div>
-
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 02</h3>
-          <span>Editorial series / 05</span>
-        </div>
-
-        <div class="editorial-feature">
-          <img src="04-editorial-03.jpg" alt="UYUNI collection, look 2 editorial composition">
-        </div>
-      </div>
-
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 03</h3>
-          <span>Editorial series / 06–07</span>
-        </div>
-
-    <div class="editorial-grid">
-  <img src="02-editorial-01.jpg" alt="UYUNI collection, look 3 editorial composition 1">
-  <img src="03-editorial-02.jpg" alt="UYUNI collection, look 3 editorial composition 2">
-</div>
     </section>
 
-    <section class="textile-section">
-      <div class="textile-intro">
-        <p class="section-number">05 / TEXTILE RESEARCH</p>
-        <div>
-          <h2>Exploring materials and performance.</h2>
+    <!-- EDITORIAL GALLERY -->
+
+    <section class="editorial-gallery-section">
+
+      <div class="gallery-label">UYUNI / Editorial</div>
+
+      <div class="editorial-gallery">
+
+        <img src="02-editorial-01.jpg" alt="UYUNI editorial photograph 01">
+
+        <img src="03-editorial-02.jpg" alt="UYUNI editorial photograph 02">
+
+        <img src="04-editorial-03.jpg" alt="UYUNI editorial photograph 03">
+
+        <img src="05-editorial-04.jpg" alt="UYUNI editorial photograph 04">
+
+        <img src="06-editorial-05.jpg" alt="UYUNI editorial photograph 05">
+
+        <img src="07-editorial-06.jpg" alt="UYUNI editorial photograph 06">
+
+        <img src="08-editorial-07.jpg" alt="UYUNI editorial photograph 07">
+
+      </div>
+    </section>
+
+    <!-- 05 TEXTILE RESEARCH -->
+
+    <section class="project-section textile-section">
+
+      <div class="section-heading">
+        <div class="section-number">05 / Textile Research</div>
+        <h2>Exploring materials and performance.</h2>
+      </div>
+
+      <div class="section-content">
+        <div class="section-text">
           <p>
-            The textile investigation examined the relationship between material properties, comfort and the demands of everyday cycling. The research considered technical and natural fabrics, breathability, reflective qualities and water repellency.
+            Textile research explored the relationship between material properties, comfort and performance in urban cycling wear.
+          </p>
+
+          <p>
+            The investigation considered technical and natural fabrics, examining characteristics such as breathability, water repellency, reflectivity and suitability for everyday use.
+          </p>
+
+          <p>
+            Material selection was approached as an essential part of the design process, connecting the functional requirements of cycling with the comfort and aesthetics of daily clothing.
           </p>
         </div>
       </div>
 
-      <div class="textile-grid">
-        <img src="10-textile-research-01.jpeg" alt="UYUNI textile research, material detail 1">
-        <img src="11-textile-research-02.jpeg" alt="UYUNI textile research, material detail 2">
-        <img src="12-textile-research-03.jpeg" alt="UYUNI textile research, material detail 3">
-        <img src="13-textile-research-04.jpeg" alt="UYUNI textile research, material detail 4">
+      <div class="textile-gallery">
+
+        <img src="10-textile-research-01.jpeg" alt="UYUNI textile research and material samples">
+
+        <img src="11-textile-research-02.jpeg" alt="UYUNI textile research detail">
+
+        <img src="12-textile-research-03.jpeg" alt="UYUNI textile material investigation">
+
+        <img src="13-textile-research-04.jpeg" alt="UYUNI textile research samples">
+
       </div>
     </section>
+
+    <!-- 06 RECOGNITION & PRESS -->
 
     <section class="press-section">
-      <div class="section-heading">
-        <p class="section-number">06 / RECOGNITION & PRESS</p>
-        <h2>Beyond the project.</h2>
+
+      <div class="press-grid">
+
+        <div class="press-title">06 / Recognition & Press</div>
+
+        <div class="press-content">
+
+          <h2>Selected press & recognition.</h2>
+
+          <p>
+            The project attracted attention from several fashion, design and lifestyle publications, including 25 Gramos, Levante, IT Fashion, Luna Dominante, SoGoodSoCute and Verlanga.
+          </p>
+
+          <p>
+            It also generated enquiries from specialist fashion, sportswear and cycling retailers interested in carrying the collection, suggesting a positive response to its concept and target audience.
+          </p>
+
+          <p>
+            UYUNI was originally developed as a Master's Degree Final Project and was not intended for commercial production.
+          </p>
+
+          <div class="press-links">
+
+            <a href="https://25gramos.com/uyuni/" target="_blank" rel="noopener noreferrer">
+              <span>25 Gramos — UYUNI</span>
+              <span>Read article ↗</span>
+            </a>
+
+            <a href="https://www.levante-emv.com/sociedad/2015/09/07/nueva-linea-ropa-ecologica-ciclistas-12540123.html" target="_blank" rel="noopener noreferrer">
+              <span>Levante — Nueva línea de ropa ecológica para ciclistas</span>
+              <span>Read article ↗</span>
+            </a>
+
+            <a href="https://www.lunadominante.com/moda-ecologica-para-ciclistas-uyuni/" target="_blank" rel="noopener noreferrer">
+              <span>Luna Dominante — Moda ecológica para ciclistas</span>
+              <span>Read article ↗</span>
+            </a>
+
+            <a href="https://www.sogoodsocute.com/ropa-ciclistas-urbans/" target="_blank" rel="noopener noreferrer">
+              <span>SoGoodSoCute — Uyuni</span>
+              <span>Read article ↗</span>
+            </a>
+
+            <a href="https://verlanga.com/diseno/generacion-las-naves-elena-cuadrado-moda-sostenible-valencia/" target="_blank" rel="noopener noreferrer">
+              <span>Verlanga — Elena Cuadrado</span>
+              <span>Read article ↗</span>
+            </a>
+
+          </div>
+        </div>
       </div>
-
-      <div class="press-content">
-        <p>
-          The project attracted attention from several fashion, design and lifestyle publications, including 25 Gramos, Levante, IT Fashion, Luna Dominante, SoGoodSoCute and Verlanga.
-        </p>
-
-        <p>
-          It also generated enquiries from specialist fashion, sportswear and cycling retailers interested in carrying the collection, suggesting a positive response to its concept and target audience.
-        </p>
-
-        <p>
-          UYUNI was originally developed as a Master's Degree Final Project and was not intended for commercial production.
-        </p>
-
-        <ul class="press-list">
-          <li>
-            <span>25 Gramos — UYUNI</span>
-            <a href="https://25gramos.com/uyuni/" target="_blank" rel="noopener noreferrer">Read article ↗</a>
-          </li>
-          <li>
-            <span>Levante — Nueva línea de ropa ecológica para ciclistas</span>
-            <a href="https://www.levante-emv.com/sociedad/2015/09/07/nueva-linea-ropa-ecologica-ciclistas-12540123.html" target="_blank" rel="noopener noreferrer">Read article ↗</a>
-          </li>
-          <li>
-            <span>Luna Dominante — Moda ecológica para ciclistas</span>
-            <a href="https://www.lunadominante.com/moda-ecologica-para-ciclistas-uyuni/" target="_blank" rel="noopener noreferrer">Read article ↗</a>
-          </li>
-          <li>
-            <span>SoGoodSoCute — Uyuni: ropa de diseño para ciclistas urbanas</span>
-            <a href="https://www.sogoodsocute.com/ropa-ciclistas-urbans/" target="_blank" rel="noopener noreferrer">Read article ↗</a>
-          </li>
-          <li>
-            <span>Verlanga — Entrevista a Elena Cuadrado</span>
-            <a href="https://verlanga.com/diseno/generacion-las-naves-elena-cuadrado-moda-sostenible-valencia/" target="_blank" rel="noopener noreferrer">Read article ↗</a>
-          </li>
-        </ul>
-
-        <p style="font-size:11px; color:#777; margin-top:20px;">
-          Selected press / 2015
-        </p>
-      </div>
-    </section>
-
-    <section class="closing">
-      <h2>Design through experimentation.</h2>
-      <a class="back-link" href="../index.html">← Back to selected work</a>
     </section>
 
   </main>
 
   <footer>
-    <span>Elena Cuadrado</span>
-    <span>Design · Research · Experimentation</span>
-    <span>© 2026</span>
+    <span>© 2026 Elena Cuadrado</span>
+    <a href="../index.html">Back to selected work ↑</a>
   </footer>
 
 </body>
