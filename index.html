@@ -4,7 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elena Cuadrado — Design & Research</title>
+
+  <title>Elena Cuadrado | Fashion, Footwear & Textile Design Research</title>
+  <meta name="description" content="Elena Cuadrado is a designer working across fashion, footwear, textile research and material experimentation. Explore selected projects and design research.">
+
+  <link rel="canonical" href="https://elenacuadrado-design.com/">
+  <link rel="alternate" hreflang="en" href="https://elenacuadrado-design.com/">
+  <link rel="alternate" hreflang="es" href="https://elenacuadrado-design.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://elenacuadrado-design.com/">
 
   <style>
     * {
@@ -13,9 +20,7 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       background: #F5F4EF;
@@ -24,10 +29,7 @@
       overflow-x: clip;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     header {
       width: 100%;
@@ -45,24 +47,32 @@
 
     nav {
       display: flex;
+      align-items: center;
       gap: 32px;
       font-size: 12px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
-    nav a:hover {
+    nav a:hover { color: #244BFF; }
+
+    .language-switch {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: 2px;
+    }
+
+    .language-switch .current {
       color: #244BFF;
+      font-weight: 700;
     }
 
-    main {
-      padding: 10vh 7% 100px;
-    }
+    .language-divider { color: #888; }
 
-    .intro {
-      min-height: 490px;
-      position: relative;
-    }
+    main { padding: 10vh 7% 100px; }
+
+    .intro { min-height: 490px; position: relative; }
 
     h1 {
       font-size: clamp(58px, 9vw, 150px);
@@ -73,9 +83,7 @@
       width: 100%;
     }
 
-    h1 span {
-      color: #244BFF;
-    }
+    h1 span { color: #244BFF; }
 
     .intro-text {
       max-width: 340px;
@@ -92,13 +100,8 @@
       margin-bottom: 35px;
     }
 
-    .work {
-      margin-top: 80px;
-    }
-
-    .project {
-      margin-bottom: 150px;
-    }
+    .work { margin-top: 80px; }
+    .project { margin-bottom: 150px; }
 
     .project-top {
       display: flex;
@@ -136,9 +139,7 @@
       transition: transform 0.6s ease;
     }
 
-    .project-image:hover img {
-      transform: scale(1.025);
-    }
+    .project-image:hover img { transform: scale(1.025); }
 
     .project-01 .project-image {
       width: 72%;
@@ -190,32 +191,93 @@
       font-size: 12px;
     }
 
-    /* TABLET AND MOBILE */
+    .press {
+      margin-top: 40px;
+      margin-bottom: 100px;
+      padding-top: 55px;
+      display: grid;
+      grid-template-columns: 35% 65%;
+      gap: 0;
+    }
+
+    .press-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #244BFF;
+      margin-bottom: 35px;
+    }
+
+    .press-content { max-width: 650px; }
+
+    .press-content h2 {
+      font-size: clamp(36px, 5vw, 65px);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .press-title {
+      color: #244BFF;
+      font-size: 17px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    .press-source {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+      margin-bottom: 35px;
+    }
+
+    .press-description {
+      max-width: 440px;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .press-quote {
+      max-width: 540px;
+      font-size: clamp(20px, 2.5vw, 29px);
+      line-height: 1.25;
+      letter-spacing: -0.7px;
+      margin-bottom: 30px;
+    }
+
+    .press-link {
+      display: inline-block;
+      color: #244BFF;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #244BFF;
+      padding-bottom: 5px;
+      transition: opacity 0.2s ease;
+    }
+
+    .press-link:hover { opacity: 0.6; }
 
     @media (max-width: 700px) {
-
       header {
         padding: 25px 6%;
         align-items: center;
         gap: 15px;
       }
 
-      .logo {
-        font-size: 17px;
-      }
+      .logo { font-size: 17px; }
 
       nav {
         gap: clamp(10px, 3vw, 18px);
         font-size: 10px;
       }
 
-      main {
-        padding: 9vh 6% 70px;
-      }
-
-      .intro {
-        min-height: 360px;
-      }
+      main { padding: 9vh 6% 70px; }
+      .intro { min-height: 360px; }
 
       h1 {
         font-size: clamp(30px, 9.5vw, 66px);
@@ -224,9 +286,7 @@
         max-width: 100%;
       }
 
-      h1 span {
-        white-space: nowrap;
-      }
+      h1 span { white-space: nowrap; }
 
       .intro-text {
         width: 80%;
@@ -235,13 +295,8 @@
         font-size: 14px;
       }
 
-      .work {
-        margin-top: 50px;
-      }
-
-      .project {
-        margin-bottom: 90px;
-      }
+      .work { margin-top: 50px; }
+      .project { margin-bottom: 90px; }
 
       .project-top {
         flex-wrap: wrap;
@@ -249,9 +304,7 @@
         gap: 8px;
       }
 
-      .project-number {
-        font-size: 10px;
-      }
+      .project-number { font-size: 10px; }
 
       .project-category {
         font-size: 9px;
@@ -272,21 +325,29 @@
         margin-top: 20px;
       }
 
-      .project-info h2 {
-        font-size: clamp(32px, 9vw, 48px);
-      }
+      .project-info h2 { font-size: clamp(32px, 9vw, 48px); }
 
       footer {
         padding: 30px 6%;
         gap: 15px;
         flex-wrap: wrap;
       }
+
+      .press {
+        grid-template-columns: 1fr;
+        margin-top: 10px;
+        margin-bottom: 70px;
+        padding-top: 35px;
+        gap: 25px;
+      }
+
+      .press-label { margin-bottom: 0; }
+      .press-content h2 { font-size: clamp(38px, 10vw, 55px); }
+      .press-title { font-size: 15px; }
+      .press-quote { font-size: 23px; }
     }
 
-    /* SMALL MOBILE SCREENS */
-
     @media (max-width: 380px) {
-
       header {
         flex-wrap: wrap;
         gap: 12px;
@@ -298,17 +359,10 @@
         gap: 22px;
       }
 
-      main {
-        padding-top: 7vh;
-      }
+      main { padding-top: 7vh; }
+      .intro { min-height: 330px; }
 
-      .intro {
-        min-height: 330px;
-      }
-
-      h1 {
-        font-size: clamp(29px, 9.5vw, 36px);
-      }
+      h1 { font-size: clamp(29px, 9.5vw, 36px); }
 
       .intro-text {
         width: 90%;
@@ -316,129 +370,26 @@
         margin-top: 28px;
       }
     }
-
-/* SELECTED PRESS & INTERVIEWS */
-
-.press {
-  margin-top: 40px;
-  margin-bottom: 100px;
-  padding-top: 55px;
-  display: grid;
-  grid-template-columns: 35% 65%;
-  gap: 0;
-}
-
-.press-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #244BFF;
-  margin-bottom: 35px;
-}
-
-.press-content {
-  max-width: 650px;
-}
-
-.press-content h2 {
-  font-size: clamp(36px, 5vw, 65px);
-  line-height: 0.98;
-  letter-spacing: -0.05em;
-  margin-bottom: 20px;
-  max-width: 600px;
-}
-
-.press-title {
-  color: #244BFF;
-  font-size: 17px;
-  line-height: 1.4;
-  margin-bottom: 12px;
-}
-
-.press-source {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: #666;
-  margin-bottom: 35px;
-}
-
-.press-description {
-  max-width: 440px;
-  font-size: 14px;
-  line-height: 1.7;
-  margin-bottom: 30px;
-}
-
-.press-quote {
-  max-width: 540px;
-  font-size: clamp(20px, 2.5vw, 29px);
-  line-height: 1.25;
-  letter-spacing: -0.7px;
-  margin-bottom: 30px;
-}
-
-.press-link {
-  display: inline-block;
-  color: #244BFF;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  border-bottom: 1px solid #244BFF;
-  padding-bottom: 5px;
-  transition: opacity 0.2s ease;
-}
-
-.press-link:hover {
-  opacity: 0.6;
-}
-
-/* PRESS — MOBILE */
-
-@media (max-width: 700px) {
-  .press {
-    grid-template-columns: 1fr;
-    margin-top: 10px;
-    margin-bottom: 70px;
-    padding-top: 35px;
-    gap: 25px;
-  }
-
-  .press-label {
-    margin-bottom: 0;
-  }
-
-  .press-content h2 {
-    font-size: clamp(38px, 10vw, 55px);
-  }
-
-  .press-title {
-    font-size: 15px;
-  }
-
-  .press-quote {
-    font-size: 23px;
-  }
-}
-
   </style>
 </head>
 
 <body>
-
   <header>
-    <a href="#" class="logo">Elena Cuadrado</a>
+    <a href="/" class="logo">Elena Cuadrado</a>
 
-    <nav>
+    <nav aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
+      <span class="language-switch" aria-label="Language">
+        <a href="/" class="current" aria-current="page" lang="en">EN</a>
+        <span class="language-divider">/</span>
+        <a href="/es/" lang="es">ES</a>
+      </span>
     </nav>
   </header>
 
   <main>
-
     <section class="intro" id="about">
       <h1>
         DESIGN<br>
@@ -453,11 +404,9 @@
     </section>
 
     <section class="work" id="work">
-
       <p class="section-label">Selected work</p>
 
       <article class="project project-01">
-
         <div class="project-top">
           <span class="project-number">01 / DESIGN THROUGH USER RESEARCH</span>
           <span class="project-category">Fashion · Research · Sustainability</span>
@@ -469,22 +418,18 @@
 
         <div class="project-info">
           <h2>UYUNI<br>Urban Cycling Wear</h2>
-
           <p>
             A research-based fashion project exploring the
             relationship between urban cycling, functionality
             and contemporary clothing.
           </p>
-
           <p class="project-meta">
             Fashion design · User research · Ergonomics
           </p>
         </div>
-
       </article>
 
       <article class="project project-02">
-
         <div class="project-top">
           <span class="project-number">02 / DESIGN THROUGH TECHNOLOGICAL EXPLORATION</span>
           <span class="project-category">Footwear · 3D Printing · Material Research</span>
@@ -496,73 +441,49 @@
 
         <div class="project-info">
           <h2>Experimental<br>Footwear</h2>
-
           <p>
             Exploring additive manufacturing as a tool for
             footwear design, product development and
             textile experimentation.
           </p>
-
           <p class="project-meta">
             Footwear design · 3D printing · Experimentation
           </p>
         </div>
-
       </article>
-
     </section>
 
     <section class="press" id="press">
-
       <div>
-        <p class="press-label">
-          Selected Press & Interviews / 01
-        </p>
+        <p class="press-label">Selected Press & Interviews / 01</p>
       </div>
 
       <div class="press-content">
-
         <h2>Designing for a circular future.</h2>
-
-        <p class="press-title">
-          Circular Design in the Footwear Industry
-        </p>
-
-        <p class="press-source">
-          TOCCO EARTH · INTERVIEW
-        </p>
-
+        <p class="press-title">Circular Design in the Footwear Industry</p>
+        <p class="press-source">TOCCO EARTH · INTERVIEW</p>
         <p class="press-description">
           A conversation on circular design, material innovation
           and the role of emerging technologies in the future
           of footwear.
         </p>
-
         <p class="press-quote">
           “The key is to consciously design each phase,
           looking for the alternative with the least impact.”
         </p>
-
         <a
           class="press-link"
           href="https://tocco.earth/article/circular-design-footwear-industry"
           target="_blank"
           rel="noopener noreferrer"
-        >
-          READ THE INTERVIEW ↗
-        </a>
-
+        >READ THE INTERVIEW ↗</a>
       </div>
-
     </section>
-
   </main>
 
   <footer id="contact">
     <span>Elena Cuadrado</span>
     <span>Design · Research · Experimentation</span>
   </footer>
-
 </body>
 </html>
-
