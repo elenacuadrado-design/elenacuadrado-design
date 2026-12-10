@@ -6,21 +6,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>UYUNI — Urban Cycling Wear | Elena Cuadrado</title>
-  <meta name="description" content="UYUNI is an independent fashion design project exploring urban cycling wear through user research, ergonomics, textile investigation and contemporary aesthetics.">
+  <meta name="description" content="UYUNI is an independent fashion design project by Elena Cuadrado exploring urban cycling wear through user research, ergonomics, textile investigation and contemporary design.">
 
+  <meta name="author" content="Elena Cuadrado">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://elenacuadrado-design.com/uyuni/">
 
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
     :root {
       --cream: #F5F4EF;
       --black: #171717;
       --blue: #244BFF;
+      --grey: #777;
+      --line: rgba(23, 23, 23, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
     html {
@@ -41,511 +45,339 @@
 
     img {
       display: block;
-      max-width: 100%;
+      width: 100%;
+      height: auto;
     }
 
-    /* HEADER */
-
-    header {
-      width: 100%;
-      padding: 28px 5%;
+    .site-header {
+      padding: 25px 4.5%;
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-start;
       gap: 30px;
     }
 
     .logo {
       font-size: 15px;
       font-weight: 700;
-      letter-spacing: -0.3px;
+      letter-spacing: -0.4px;
     }
 
-    nav {
+    .header-right {
       display: flex;
-      align-items: center;
-      gap: 25px;
+      gap: 35px;
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
-    nav a {
-      transition: color 0.2s ease;
-    }
-
-    nav a:hover {
+    .header-right a:hover,
+    .back-link:hover {
       color: var(--blue);
     }
 
-    /* PROJECT INTRO */
-
     .project-intro {
-      padding: 100px 5% 90px;
+      padding: 105px 4.5% 65px;
     }
 
     .eyebrow {
       font-size: 11px;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      color: var(--blue);
       margin-bottom: 25px;
+      font-weight: 700;
     }
 
     h1 {
-      font-size: clamp(60px, 10vw, 150px);
-      line-height: 0.88;
-      letter-spacing: -0.085em;
+      font-size: clamp(65px, 12vw, 175px);
+      line-height: 0.82;
+      letter-spacing: -0.095em;
       font-weight: 700;
-      max-width: 1100px;
+      text-transform: uppercase;
     }
 
     h1 span {
+      display: block;
       color: var(--blue);
     }
 
-    .project-subtitle {
-      font-size: clamp(20px, 3vw, 34px);
-      margin-top: 55px;
-      letter-spacing: -1.2px;
-    }
-
-    .intro-grid {
+    .intro-bottom {
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
       gap: 10%;
+      align-items: end;
       margin-top: 75px;
-      align-items: start;
     }
 
-    .intro-copy {
-      max-width: 700px;
+    .intro-statement {
+      font-size: clamp(21px, 2.4vw, 34px);
+      line-height: 1.2;
+      max-width: 720px;
+      letter-spacing: -1px;
+      font-weight: 600;
     }
 
-    .intro-copy p {
-      font-size: 16px;
+    .intro-description {
+      font-size: 14px;
       line-height: 1.65;
-      margin-bottom: 18px;
+      max-width: 480px;
     }
-
-    .intro-copy .lead {
-      font-size: 21px;
-      line-height: 1.35;
-      font-weight: 700;
-      margin-bottom: 25px;
-    }
-
-    .project-details {
-      font-size: 12px;
-      line-height: 1.9;
-      border-top: 1px solid var(--black);
-      padding-top: 15px;
-    }
-
-    .project-details strong {
-      font-weight: 700;
-    }
-
-    /* HERO IMAGE */
 
     .hero-image {
-      width: 100%;
-      padding: 0 5%;
+      padding: 0 4.5%;
     }
 
     .hero-image img {
       width: 100%;
-      height: auto;
+      max-height: 780px;
+      object-fit: cover;
+      object-position: center;
     }
 
-    /* PROJECT SECTIONS */
+    .project-info {
+      padding: 55px 4.5% 100px;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10%;
+      border-bottom: 1px solid var(--line);
+    }
 
-    .project-section {
-      padding: 130px 5% 50px;
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .metadata {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px 45px;
+      max-width: 750px;
+    }
+
+    .metadata-item {
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .metadata-item strong {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      color: var(--grey);
+    }
+
+    .content-section {
+      padding: 110px 4.5%;
+      border-bottom: 1px solid var(--line);
     }
 
     .section-heading {
       display: grid;
       grid-template-columns: 1fr 2fr;
-      gap: 40px;
-      margin-bottom: 45px;
-      align-items: start;
+      gap: 10%;
+      margin-bottom: 55px;
     }
 
     .section-number {
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding-top: 10px;
+      color: var(--blue);
+      font-weight: 700;
     }
 
-    .section-heading h2 {
-      font-size: clamp(32px, 5.2vw, 76px);
+    h2 {
+      font-size: clamp(34px, 5vw, 68px);
       line-height: 0.98;
       letter-spacing: -0.065em;
       text-transform: uppercase;
-      max-width: 950px;
+      max-width: 850px;
     }
 
     .section-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8%;
-      align-items: start;
       margin-left: 33.3%;
+      max-width: 760px;
     }
 
-    .section-text {
-      max-width: 560px;
+    .section-content p {
+      font-size: 15px;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    .section-content ul {
+      padding-left: 20px;
+      margin: 25px 0;
+    }
+
+    .section-content li {
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 9px;
+    }
+
+    .concept-image {
+      width: 62%;
+      margin: 70px 0 0 auto;
+    }
+
+    .editorial-section {
+      padding: 110px 4.5%;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .editorial-intro {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10%;
+      margin-bottom: 70px;
+    }
+
+    .editorial-intro h2 {
+      font-size: clamp(40px, 6vw, 85px);
+    }
+
+    .editorial-gallery-label {
+      border-top: 1px solid var(--line);
+      padding: 15px 0 25px;
+      margin-bottom: 25px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+
+    .editorial-grid img {
+      width: 100%;
+      height: auto;
+    }
+
+    .editorial-grid img:nth-child(even) {
+      margin-top: 55px;
+    }
+
+    .textile-section {
+      padding: 110px 4.5%;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .textile-intro {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 10%;
+      margin-bottom: 55px;
+    }
+
+    .textile-intro h2 {
+      font-size: clamp(35px, 5vw, 65px);
+    }
+
+    .textile-intro p {
+      max-width: 600px;
       font-size: 15px;
       line-height: 1.7;
     }
 
-    .section-text p {
-      margin-bottom: 18px;
-    }
-
-    .section-text ul {
-      padding-left: 18px;
-      margin: 15px 0 20px;
-    }
-
-    .section-text li {
-      padding-left: 5px;
-      margin-bottom: 9px;
-    }
-
-    .section-image img {
-      width: 100%;
-      height: auto;
-    }
-
-    /* FINAL OUTCOME */
-
-    .final-outcome {
-      padding-top: 130px;
-    }
-
-    .final-outcome .section-content {
-      display: block;
-    }
-
-    .final-outcome .section-text {
-      max-width: 700px;
-    }
-
-    /* EDITORIAL GALLERY */
-
-    .editorial-gallery-section {
-      padding: 90px 5% 100px;
-    }
-
-    .gallery-label {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-bottom: 35px;
-    }
-
-    .editorial-gallery {
+    .textile-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-      align-items: start;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 15px;
     }
 
-    .editorial-gallery img {
-      width: 100%;
-      height: auto;
-      border: 0;
-      outline: 0;
-      box-shadow: none;
+    .textile-grid img {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
     }
-
-    .editorial-gallery img:first-child {
-      grid-column: 1 / -1;
-      width: 76%;
-      margin-left: auto;
-    }
-
-    .editorial-gallery img:nth-child(3n + 2) {
-      margin-top: 55px;
-    }
-
-    /* TEXTILE RESEARCH */
-
-    .textile-section {
-      padding-top: 120px;
-    }
-
-    .textile-gallery {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-      margin-left: 33.3%;
-      align-items: start;
-    }
-
-    .textile-gallery img {
-      width: 100%;
-      height: auto;
-    }
-
-    .textile-gallery img:nth-child(even) {
-      margin-top: 55px;
-    }
-
-    /* PRESS */
 
     .press-section {
-      padding: 140px 5% 120px;
+      padding: 110px 4.5%;
+      border-bottom: 1px solid var(--line);
     }
 
-    .press-grid {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 40px;
-    }
-
-    .press-title {
-      font-size: 11px;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .press-content h2 {
-      font-size: clamp(32px, 5vw, 70px);
-      line-height: 0.95;
-      letter-spacing: -0.06em;
-      text-transform: uppercase;
-      margin-bottom: 35px;
+    .press-content {
+      margin-left: 33.3%;
+      max-width: 760px;
     }
 
     .press-content p {
-      max-width: 650px;
       font-size: 15px;
       line-height: 1.7;
       margin-bottom: 20px;
     }
 
-    .press-links {
+    .press-list {
+      list-style: none;
       margin-top: 35px;
-      border-top: 1px solid var(--black);
     }
 
-    .press-links a {
+    .press-list li {
+      border-top: 1px solid var(--line);
+      padding: 16px 0;
+      font-size: 14px;
       display: flex;
       justify-content: space-between;
       gap: 20px;
-      padding: 17px 0;
-      border-bottom: 1px solid rgba(23, 23, 23, 0.35);
-      font-size: 14px;
-      transition: color 0.2s ease;
     }
 
-    .press-links a:hover {
+    .press-list a {
       color: var(--blue);
     }
 
-    .press-links span:last-child {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+    .press-list a:hover {
+      text-decoration: underline;
     }
 
-    /* FOOTER */
+    .closing {
+      padding: 90px 4.5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 30px;
+    }
+
+    .closing h2 {
+      font-size: clamp(40px, 7vw, 100px);
+      max-width: 700px;
+    }
+
+    .back-link {
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
 
     footer {
-      padding: 30px 5%;
-      border-top: 1px solid rgba(23, 23, 23, 0.3);
+      padding: 25px 4.5%;
+      border-top: 1px solid var(--line);
       display: flex;
       justify-content: space-between;
       gap: 20px;
-      font-size: 11px;
-      text-transform: uppercase;
+      font-size: 10px;
       letter-spacing: 1px;
+      text-transform: uppercase;
     }
-
-    footer a:hover {
-      color: var(--blue);
-    }
-
-    /* TABLET */
-
-    @media (max-width: 900px) {
-      .intro-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-
-      .section-content {
-        margin-left: 20%;
-        grid-template-columns: 1fr 1fr;
-        gap: 5%;
-      }
-
-      .textile-gallery {
-        margin-left: 20%;
-      }
-
-      .section-heading {
-        grid-template-columns: 1fr 2fr;
-      }
-    }
-
-    /* MOBILE */
 
     @media (max-width: 700px) {
-      header {
-        padding: 22px 5%;
-        align-items: flex-start;
+      .site-header {
+        padding: 20px 5%;
       }
 
-      nav {
-        gap: 13px;
-        font-size: 9px;
-      }
-
-      .project-intro {
-        padding-top: 75px;
-        padding-bottom: 60px;
-      }
-
-      h1 {
-        font-size: clamp(38px, 10vw, 66px);
-        line-height: 0.92;
-      }
-
-      .project-subtitle {
-        margin-top: 35px;
-      }
-
-      .intro-grid {
-        margin-top: 45px;
-      }
-
-      .intro-copy p {
-        font-size: 14px;
-      }
-
-      .intro-copy .lead {
-        font-size: 18px;
-      }
-
-      .project-section {
-        padding-top: 90px;
-      }
-
-      .section-heading {
-        display: block;
-        margin-bottom: 30px;
-      }
-
-      .section-number {
-        margin-bottom: 20px;
-      }
-
-      .section-heading h2 {
-        font-size: clamp(34px, 8vw, 54px);
-      }
-
-      .section-content {
-        display: flex;
-        flex-direction: column;
-        gap: 25px;
-        margin-left: 0;
-      }
-
-      .section-text {
-        font-size: 14px;
-      }
-
-      .section-image {
-        width: 100%;
-      }
-
-      .editorial-gallery-section {
-        padding-top: 60px;
-      }
-
-      .editorial-gallery {
-        grid-template-columns: 1fr;
+      .header-right {
         gap: 15px;
-      }
-
-      .editorial-gallery img:first-child {
-        grid-column: auto;
-        width: 100%;
-      }
-
-      .editorial-gallery img:nth-child(3n + 2) {
-        margin-top: 0;
-      }
-
-      .textile-gallery {
-        grid-template-columns: 1fr;
-        margin-left: 0;
-        gap: 15px;
-      }
-
-      .textile-gallery img:nth-child(even) {
-        margin-top: 0;
-      }
-
-      .press-grid {
-        display: block;
-      }
-
-      .press-title {
-        margin-bottom: 25px;
-      }
-
-      .press-content h2 {
-        font-size: 42px;
-      }
-
-      .press-links a {
-        font-size: 12px;
-      }
-
-      footer {
-        flex-direction: column;
         font-size: 10px;
       }
-    }
-
-    @media (max-width: 380px) {
-      header {
-        flex-wrap: wrap;
-      }
-
-      nav {
-        width: 100%;
-        justify-content: flex-start;
-      }
-
-      h1 {
-        font-size: 36px;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
-  <header>
-    <a class="logo" href="../index.html">ELENA CUADRADO</a>
-
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="../index.html#work">Selected Work</a>
-      <a href="../index.html#about">About</a>
-      <a href="../index.html#contact">Contact</a>
-      <a href="../index.html">EN</a>
-      <a href="../es/index.html">ES</a>
-    </nav>
-  </header>
-
-  <main>
 
       .project-intro {
         padding: 85px 5% 45px;
@@ -575,7 +407,6 @@
       .project-info,
       .content-section,
       .editorial-section,
-      .process-section,
       .textile-section,
       .press-section {
         padding: 70px 5%;
@@ -586,7 +417,6 @@
       }
 
       .section-content,
-      .process-grid,
       .press-content {
         margin-left: 0;
       }
@@ -602,14 +432,6 @@
 
       .editorial-grid img:nth-child(even) {
         margin-top: 25px;
-      }
-
-      .look-two {
-        width: 100%;
-      }
-
-      .look-block {
-        margin-bottom: 65px;
       }
 
       .textile-grid {
@@ -726,6 +548,8 @@
       </div>
     </section>
 
+    <!-- 01 / CONCEPT -->
+
     <section class="content-section">
       <div class="section-heading">
         <p class="section-number">01 / CONCEPT</p>
@@ -751,9 +575,11 @@
       </div>
 
       <div class="concept-image">
-        <img src="02-editorial-01.jpg" alt="UYUNI collection, first editorial composition">
+        <img src="02-editorial-01.jpg" alt="UYUNI collection, editorial photograph">
       </div>
     </section>
+
+    <!-- 02 / RESEARCH -->
 
     <section class="content-section">
       <div class="section-heading">
@@ -782,7 +608,13 @@
           The project also investigated material choices and design strategies aimed at reducing environmental impact and extending garment lifespan.
         </p>
       </div>
+
+      <div class="concept-image">
+        <img src="09-sketches-01.jpg" alt="UYUNI research and design sketches">
+      </div>
     </section>
+
+    <!-- 03 / DESIGN PROCESS -->
 
     <section class="content-section">
       <div class="section-heading">
@@ -812,80 +644,56 @@
       </div>
 
       <div class="concept-image">
-        <img src="09-sketches-01.jpg" alt="UYUNI design sketches and garment development">
+        <img src="10-sketches-02.jpg" alt="UYUNI garment development sketches">
       </div>
     </section>
+
+    <!-- 04 / FINAL OUTCOME -->
 
     <section class="editorial-section">
       <div class="editorial-intro">
         <p class="section-number">04 / FINAL OUTCOME</p>
         <div>
           <h2>Urban mobility, reimagined.</h2>
+
           <p style="font-size:15px; line-height:1.7; margin-top:25px; max-width:650px;">
             The first UYUNI collection translates the research into a series of contemporary garments designed for everyday urban mobility.
           </p>
+
           <p style="font-size:15px; line-height:1.7; margin-top:15px; max-width:650px;">
             A predominantly white palette, minimalist silhouettes and functional details establish a distinctive visual identity, balancing technical performance with an understated urban aesthetic.
           </p>
+
           <p style="font-size:15px; line-height:1.7; margin-top:15px; max-width:650px;">
             The collection was photographed in collaboration with Beatriz Tafaner, exploring the relationship between clothing, urban architecture and cycling culture.
           </p>
         </div>
       </div>
+    </section>
 
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 01</h3>
-          <span>Editorial series / 01–02</span>
-        </div>
+    <!-- EDITORIAL GALLERY -->
 
-        <div class="editorial-grid">
-          <img src="02-editorial-01.jpg" alt="UYUNI collection, look 1 editorial composition 1">
-          <img src="03-editorial-02.jpg" alt="UYUNI collection, look 1 editorial composition 2">
-        </div>
+    <section class="editorial-section">
+      <div class="editorial-gallery-label">
+        UYUNI / EDITORIAL
       </div>
 
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 02</h3>
-          <span>Editorial series / 03</span>
-        </div>
-
-        <div class="look-two">
-          <img src="04-editorial-03.jpg" alt="UYUNI collection, look 2 editorial composition">
-        </div>
-      </div>
-
-      <div class="look-block">
-        <div class="look-heading">
-          <h3>Look 03</h3>
-          <span>Editorial series / 04–07</span>
-        </div>
-
-        <div class="editorial-grid look-three">
-          <img src="05-editorial-04.jpg" alt="UYUNI collection, look 3 editorial composition 1">
-          <img src="06-editorial-05.jpg" alt="UYUNI collection, look 3 editorial composition 2">
-          <img src="07-editorial-06.jpg" alt="UYUNI collection, look 3 editorial composition 3">
-          <img src="08-editorial-07.jpg" alt="UYUNI collection, look 3 editorial composition 4">
-        </div>
+      <div class="editorial-grid">
+        <img src="02-editorial-01.jpg" alt="UYUNI editorial photograph 01">
+        <img src="03-editorial-02.jpg" alt="UYUNI editorial photograph 02">
+        <img src="04-editorial-03.jpg" alt="UYUNI editorial photograph 03">
+        <img src="05-editorial-04.jpg" alt="UYUNI editorial photograph 04">
+        <img src="06-editorial-05.jpg" alt="UYUNI editorial photograph 05">
+        <img src="07-editorial-06.jpg" alt="UYUNI editorial photograph 06">
+        <img src="08-editorial-07.jpg" alt="UYUNI editorial photograph 07">
       </div>
     </section>
 
-    <section class="process-section">
-      <div class="section-heading">
-        <p class="section-number">05 / SKETCHES</p>
-        <h2>From research to design.</h2>
-      </div>
-
-      <div class="process-grid">
-        <img src="09-sketches-01.jpg" alt="UYUNI fashion design sketches 1">
-        <img src="10-sketches-02.jpg" alt="UYUNI fashion design sketches 2">
-      </div>
-    </section>
+    <!-- 05 / TEXTILE RESEARCH -->
 
     <section class="textile-section">
       <div class="textile-intro">
-        <p class="section-number">06 / TEXTILE RESEARCH</p>
+        <p class="section-number">05 / TEXTILE RESEARCH</p>
         <div>
           <h2>Exploring materials and performance.</h2>
           <p style="margin-top:25px;">
@@ -895,16 +703,18 @@
       </div>
 
       <div class="textile-grid">
-        <img src="11-textile-research-01.jpeg" alt="UYUNI textile research, material detail 1">
-        <img src="12-textile-research-02.jpeg" alt="UYUNI textile research, material detail 2">
-        <img src="13-textile-research-03.jpeg" alt="UYUNI textile research, material detail 3">
-        <img src="14-textile-research-04.jpeg" alt="UYUNI textile research, material detail 4">
+        <img src="10-textile-research-01.jpeg" alt="UYUNI textile research, material detail 1">
+        <img src="11-textile-research-02.jpeg" alt="UYUNI textile research, material detail 2">
+        <img src="12-textile-research-03.jpeg" alt="UYUNI textile research, material detail 3">
+        <img src="13-textile-research-04.jpeg" alt="UYUNI textile research, material detail 4">
       </div>
     </section>
 
+    <!-- 06 / RECOGNITION & PRESS -->
+
     <section class="press-section">
       <div class="section-heading">
-        <p class="section-number">07 / RECOGNITION & PRESS</p>
+        <p class="section-number">06 / RECOGNITION & PRESS</p>
         <h2>Beyond the project.</h2>
       </div>
 
