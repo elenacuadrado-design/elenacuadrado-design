@@ -1,13 +1,19 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Elena Cuadrado — Design & Research</title>
+  <meta name="description" content="Elena Cuadrado — Design, research and experimentation in fashion, footwear and material innovation.">
+  <link rel="canonical" href="https://elenacuadrado-design.com/">
 
   <style>
+    /* =========================
+       GLOBAL
+    ========================= */
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -30,22 +36,35 @@
       text-decoration: none;
     }
 
+    img {
+      max-width: 100%;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
     header {
       width: 100%;
       padding: 34px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 24px;
     }
 
     .logo {
       font-size: 19px;
       font-weight: 700;
       letter-spacing: -0.7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: inline-block;
     }
 
     nav {
       display: flex;
+      align-items: center;
       gap: 32px;
       font-size: 12px;
       text-transform: uppercase;
@@ -55,6 +74,10 @@
     nav a:hover {
       color: #244BFF;
     }
+
+    /* =========================
+       MAIN INTRO
+    ========================= */
 
     main {
       padding: 10vh 7% 100px;
@@ -85,6 +108,10 @@
       font-size: 15px;
       line-height: 1.6;
     }
+
+    /* =========================
+       SELECTED WORK
+    ========================= */
 
     .section-label {
       font-size: 11px;
@@ -171,34 +198,135 @@
     }
 
     .project-info p {
-      font-size: 14px;
+      font-size: 15px;
       line-height: 1.6;
       max-width: 380px;
     }
 
     .project-meta {
       margin-top: 25px;
-      font-size: 11px;
+      font-size: 11px !important;
       text-transform: uppercase;
       letter-spacing: 1px;
       color: #666;
     }
 
+    /* =========================
+       SELECTED PRESS & INTERVIEWS
+    ========================= */
+
+    .press {
+      margin-top: 40px;
+      margin-bottom: 100px;
+      padding-top: 55px;
+      display: grid;
+      grid-template-columns: 35% 65%;
+      gap: 0;
+    }
+
+    .press-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #244BFF;
+      margin-bottom: 35px;
+    }
+
+    .press-content {
+      max-width: 650px;
+      min-width: 0;
+    }
+
+    .press-image {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 1.5 / 1;
+      object-fit: cover;
+      object-position: center;
+      margin-bottom: 35px;
+      background: #E8E7E1;
+    }
+
+    .press-content h2 {
+      font-size: clamp(36px, 5vw, 65px);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .press-title {
+      color: #244BFF;
+      font-size: 17px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    .press-source {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #666;
+      margin-bottom: 35px;
+    }
+
+    .press-description {
+      max-width: 440px;
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .press-quote {
+      max-width: 540px;
+      font-size: clamp(20px, 2.5vw, 29px);
+      line-height: 1.25;
+      letter-spacing: -0.7px;
+      margin-bottom: 30px;
+    }
+
+    .press-link {
+      display: inline-block;
+      color: #244BFF;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #244BFF;
+      padding-bottom: 5px;
+      transition: opacity 0.2s ease;
+    }
+
+    .press-link:hover {
+      opacity: 0.6;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
     footer {
       padding: 40px 7%;
       display: flex;
       justify-content: space-between;
+      gap: 15px;
       font-size: 12px;
     }
 
-    /* TABLET AND MOBILE */
+    /* =========================
+       TABLET AND MOBILE
+    ========================= */
 
     @media (max-width: 700px) {
 
+      /* HEADER */
+
       header {
         padding: 25px 6%;
-        align-items: center;
-        gap: 15px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 18px;
       }
 
       .logo {
@@ -206,20 +334,26 @@
       }
 
       nav {
-        gap: clamp(10px, 3vw, 18px);
-        font-size: 10px;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 22px;
+        font-size: 11px;
       }
 
+      /* MAIN */
+
       main {
-        padding: 9vh 6% 70px;
+        padding: 7vh 6% 65px;
       }
 
       .intro {
-        min-height: 360px;
+        min-height: 0;
+        padding-bottom: 65px;
       }
 
       h1 {
-        font-size: clamp(30px, 9.5vw, 66px);
+        font-size: clamp(32px, 9.5vw, 66px);
         line-height: 1;
         letter-spacing: -0.06em;
         max-width: 100%;
@@ -230,33 +364,44 @@
       }
 
       .intro-text {
-        width: 80%;
-        margin-left: 20%;
-        margin-top: 35px;
-        font-size: 14px;
+        width: 85%;
+        max-width: 340px;
+        margin-left: 15%;
+        margin-top: 30px;
+        font-size: 15px;
+        line-height: 1.65;
       }
 
+      /* SELECTED WORK */
+
       .work {
-        margin-top: 50px;
+        margin-top: 15px;
+      }
+
+      .section-label {
+        font-size: 10px;
+        margin-bottom: 28px;
       }
 
       .project {
-        margin-bottom: 90px;
+        margin-bottom: 85px;
       }
 
       .project-top {
-        flex-wrap: wrap;
+        flex-direction: column;
         align-items: flex-start;
         gap: 8px;
+        margin-bottom: 16px;
       }
 
       .project-number {
         font-size: 10px;
+        line-height: 1.5;
       }
 
       .project-category {
-        font-size: 9px;
-        text-align: left;
+        font-size: 10px;
+        line-height: 1.5;
       }
 
       .project-01 .project-image,
@@ -274,154 +419,133 @@
       }
 
       .project-info h2 {
-        font-size: clamp(32px, 9vw, 48px);
+        font-size: clamp(32px, 8.5vw, 48px);
+        line-height: 1.02;
+        margin-bottom: 15px;
       }
+
+      .project-info p {
+        font-size: 15px;
+        line-height: 1.65;
+      }
+
+      .project-meta {
+        margin-top: 18px;
+        font-size: 10px !important;
+      }
+
+      /* SELECTED PRESS */
+
+      .press {
+        grid-template-columns: 1fr;
+        margin-top: 0;
+        margin-bottom: 65px;
+        padding-top: 25px;
+        gap: 22px;
+      }
+
+      .press-label {
+        font-size: 10px;
+        margin-bottom: 0;
+      }
+
+      .press-content {
+        width: 100%;
+        max-width: none;
+      }
+
+      .press-image {
+        width: 100%;
+        max-width: none;
+        aspect-ratio: 1.3 / 1;
+        max-height: 320px;
+        margin-bottom: 25px;
+      }
+
+      .press-content h2 {
+        font-size: clamp(34px, 8.5vw, 48px);
+        line-height: 1;
+        margin-bottom: 16px;
+      }
+
+      .press-title {
+        font-size: 16px;
+        line-height: 1.45;
+      }
+
+      .press-source {
+        font-size: 10px;
+        margin-bottom: 25px;
+      }
+
+      .press-description {
+        font-size: 15px;
+        line-height: 1.65;
+        margin-bottom: 25px;
+      }
+
+      .press-quote {
+        font-size: clamp(21px, 5.5vw, 25px);
+        line-height: 1.3;
+        margin-bottom: 25px;
+      }
+
+      .press-link {
+        font-size: 11px;
+      }
+
+      /* FOOTER */
 
       footer {
         padding: 30px 6%;
-        gap: 15px;
         flex-wrap: wrap;
+        font-size: 11px;
+        line-height: 1.5;
       }
     }
 
-    /* SMALL MOBILE SCREENS */
+    /* =========================
+       VERY SMALL SCREENS
+    ========================= */
 
     @media (max-width: 380px) {
 
       header {
-        flex-wrap: wrap;
-        gap: 12px;
+        padding: 22px 6%;
+      }
+
+      .logo {
+        font-size: 16px;
       }
 
       nav {
-        width: 100%;
-        justify-content: flex-start;
-        gap: 22px;
+        gap: 20px;
+        font-size: 10px;
       }
 
       main {
-        padding-top: 7vh;
-      }
-
-      .intro {
-        min-height: 330px;
+        padding-top: 6vh;
       }
 
       h1 {
-        font-size: clamp(29px, 9.5vw, 36px);
+        font-size: clamp(30px, 9.3vw, 35px);
       }
 
       .intro-text {
         width: 90%;
         margin-left: 10%;
-        margin-top: 28px;
+        margin-top: 25px;
+        font-size: 14px;
+      }
+
+      .project-info h2 {
+        font-size: 32px;
+      }
+
+      .press-content h2 {
+        font-size: 34px;
       }
     }
-
-/* SELECTED PRESS & INTERVIEWS */
-
-.press {
-  margin-top: 40px;
-  margin-bottom: 100px;
-  padding-top: 55px;
-  display: grid;
-  grid-template-columns: 35% 65%;
-  gap: 0;
-}
-
-.press-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #244BFF;
-  margin-bottom: 35px;
-}
-
-.press-content {
-  max-width: 650px;
-}
-
-.press-content h2 {
-  font-size: clamp(36px, 5vw, 65px);
-  line-height: 0.98;
-  letter-spacing: -0.05em;
-  margin-bottom: 20px;
-  max-width: 600px;
-}
-
-.press-title {
-  color: #244BFF;
-  font-size: 17px;
-  line-height: 1.4;
-  margin-bottom: 12px;
-}
-
-.press-source {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: #666;
-  margin-bottom: 35px;
-}
-
-.press-description {
-  max-width: 440px;
-  font-size: 14px;
-  line-height: 1.7;
-  margin-bottom: 30px;
-}
-
-.press-quote {
-  max-width: 540px;
-  font-size: clamp(20px, 2.5vw, 29px);
-  line-height: 1.25;
-  letter-spacing: -0.7px;
-  margin-bottom: 30px;
-}
-
-.press-link {
-  display: inline-block;
-  color: #244BFF;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  border-bottom: 1px solid #244BFF;
-  padding-bottom: 5px;
-  transition: opacity 0.2s ease;
-}
-
-.press-link:hover {
-  opacity: 0.6;
-}
-
-/* PRESS — MOBILE */
-
-@media (max-width: 700px) {
-  .press {
-    grid-template-columns: 1fr;
-    margin-top: 10px;
-    margin-bottom: 70px;
-    padding-top: 35px;
-    gap: 25px;
-  }
-
-  .press-label {
-    margin-bottom: 0;
-  }
-
-  .press-content h2 {
-    font-size: clamp(38px, 10vw, 55px);
-  }
-
-  .press-title {
-    font-size: 15px;
-  }
-
-  .press-quote {
-    font-size: 23px;
-  }
-}
 
   </style>
 </head>
@@ -429,9 +553,9 @@
 <body>
 
   <header>
-    <a href="#" class="logo">Elena Cuadrado</a>
+    <a href="/" class="logo">Elena Cuadrado</a>
 
-    <nav>
+    <nav aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
@@ -464,12 +588,14 @@
           <span class="project-category">Fashion · Research · Sustainability</span>
         </div>
 
-        <div class="project-image">
+        <a href="/uyuni/" class="project-image">
           <img src="uyuni-cover.jpg" alt="UYUNI — Urban Cycling Wear, fashion project">
-        </div>
+        </a>
 
         <div class="project-info">
-          <h2>UYUNI<br>Urban Cycling Wear</h2>
+          <h2>
+            <a href="/uyuni/">UYUNI<br>Urban Cycling Wear</a>
+          </h2>
 
           <p>
             A research-based fashion project exploring the
@@ -514,44 +640,50 @@
     </section>
 
     <section class="press" id="press">
-  <div>
-    <p class="press-label">Selected Press & Interviews / 01</p>
-  </div>
 
-  <div class="press-content">
+      <div>
+        <p class="press-label">Selected Press & Interviews / 01</p>
+      </div>
 
-    <img
-      class="press-image"
-      src="tocco-cover.jpg"
-      alt="TOCCO — Circular Design in the Footwear Industry"
-    >
+      <div class="press-content">
 
-    <h2>Designing for a circular future.</h2>
+        <img
+          class="press-image"
+          src="tosco-cover.jpg"
+          alt="TOSCO — Circular Design in the Footwear Industry"
+        >
 
-    <p class="press-title">Circular Design in the Footwear Industry</p>
+        <h2>Designing for a circular future.</h2>
 
-    <p class="press-source">TOCCO EARTH · INTERVIEW</p>
+        <p class="press-title">
+          Circular Design in the Footwear Industry
+        </p>
 
-    <p class="press-description">
-      A conversation on circular design, material innovation
-      and the role of emerging technologies in the future
-      of footwear.
-    </p>
+        <p class="press-source">
+          TOCCO EARTH · INTERVIEW
+        </p>
 
-    <p class="press-quote">
-      “The key is to consciously design each phase,
-      looking for the alternative with the least impact.”
-    </p>
+        <p class="press-description">
+          A conversation on circular design, material innovation
+          and the role of emerging technologies in the future
+          of footwear.
+        </p>
 
-    <a
-      class="press-link"
-      href="https://tocco.earth/article/circular-design-footwear-industry"
-      target="_blank"
-      rel="noopener noreferrer"
-    >READ THE INTERVIEW ↗</a>
+        <p class="press-quote">
+          “The key is to consciously design each phase,
+          looking for the alternative with the least impact.”
+        </p>
 
-  </div>
-</section>
+        <a
+          class="press-link"
+          href="https://tocco.earth/article/circular-design-footwear-industry"
+          target="_blank"
+          rel="noopener noreferrer"
+        >READ THE INTERVIEW ↗</a>
+
+      </div>
+
+    </section>
 
   </main>
 
@@ -562,6 +694,5 @@
 
 </body>
 </html>
-
 
 
