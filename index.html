@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +8,9 @@
   <meta name="description" content="Elena Cuadrado is a designer working across fashion, footwear, textile research and material experimentation. Explore selected projects and design research.">
 
   <link rel="canonical" href="https://elenacuadrado-design.com/">
+  <link rel="alternate" hreflang="en" href="https://elenacuadrado-design.com/">
+  <link rel="alternate" hreflang="es" href="https://elenacuadrado-design.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://elenacuadrado-design.com/">
 
   <style>
     * {
@@ -36,17 +38,15 @@
       align-items: center;
     }
 
-   .logo {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #171717;
-  text-decoration: none;
-  white-space: nowrap;
+    .logo {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.7px;
+ white-space: nowrap;
   flex-shrink: 0;
   display: inline-block;
-}
+
+    }
 
     nav {
       display: flex;
@@ -186,12 +186,6 @@
       letter-spacing: 1px;
       color: #666;
     }
-    .project {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
 
     footer {
       padding: 40px 7%;
@@ -379,68 +373,11 @@
         margin-top: 28px;
       }
     }
-    /* MOBILE — TEXT READABILITY */
-@media (max-width: 700px) {
-
-  body {
-    font-size: 16px;
-  }
-
-  p,
-  li {
-    font-size: 15px;
-    line-height: 1.65;
-  }
-
-  nav a {
-    font-size: 13px;
-  }
-
-  .logo {
-    font-size: 14px;
-  }
-
-  h2 {
-    font-size: 28px;
-    line-height: 1.1;
-  }
-
-}
-    /* MOBILE — TEXT READABILITY */
-@media (max-width: 700px) {
-
-  body {
-    font-size: 16px;
-  }
-
-  p,
-  li {
-    font-size: 15px;
-    line-height: 1.65;
-  }
-
-  nav a {
-    font-size: 13px;
-  }
-
-  .logo {
-    font-size: 14px;
-  }
-
-  h2 {
-    font-size: 28px;
-    line-height: 1.1;
-  }
-
-}
   </style>
 </head>
 
 <body>
-  <header>
-    <a href="/" class="logo">ELENA CUADRADO</a>
-
-   <nav aria-label="Main navigation">
+ <nav aria-label="Main navigation">
   <a href="#work">Work</a>
   <a href="#about">About</a>
   <a href="#contact">Contact</a>
@@ -470,11 +407,10 @@
           <span class="project-category">Fashion · Research · Sustainability</span>
         </div>
 
-        <a href="/uyuni/" class="project">
-  <img src="uyuni-cover.jpg" alt="UYUNI — Urban Cycling Wear">
-  <h2>UYUNI</h2>
-  <p>Urban Cycling Wear</p>
-</a>
+        <div class="project-image">
+          <img src="uyuni-cover.jpg" alt="UYUNI — Urban Cycling Wear, fashion project">
+        </div>
+
         <div class="project-info">
           <h2>UYUNI<br>Urban Cycling Wear</h2>
           <p>
@@ -512,45 +448,33 @@
       </article>
     </section>
 
-   <section class="press" id="press">
-  <div>
-    <p class="press-label">Selected Press & Interviews / 01</p>
-  </div>
+    <section class="press" id="press">
+      <div>
+        <p class="press-label">Selected Press & Interviews / 01</p>
+      </div>
 
-  <div class="press-content">
-
-    <img
-      class="press-image"
-      src="tocco-cover.jpg"
-      alt="TOCCO — Circular Design in the Footwear Industry"
-    >
-
-    <h2>Designing for a circular future.</h2>
-
-    <p class="press-title">Circular Design in the Footwear Industry</p>
-
-    <p class="press-source">TOCCO EARTH · INTERVIEW</p>
-
-    <p class="press-description">
-      A conversation on circular design, material innovation
-      and the role of emerging technologies in the future
-      of footwear.
-    </p>
-
-    <p class="press-quote">
-      “The key is to consciously design each phase,
-      looking for the alternative with the least impact.”
-    </p>
-
-    <a
-      class="press-link"
-      href="https://tocco.earth/article/circular-design-footwear-industry"
-      target="_blank"
-      rel="noopener noreferrer"
-    >READ THE INTERVIEW ↗</a>
-
-  </div>
-</section>
+      <div class="press-content">
+        <h2>Designing for a circular future.</h2>
+        <p class="press-title">Circular Design in the Footwear Industry</p>
+        <p class="press-source">TOCCO EARTH · INTERVIEW</p>
+        <p class="press-description">
+          A conversation on circular design, material innovation
+          and the role of emerging technologies in the future
+          of footwear.
+        </p>
+        <p class="press-quote">
+          “The key is to consciously design each phase,
+          looking for the alternative with the least impact.”
+        </p>
+        <a
+          class="press-link"
+          href="https://tocco.earth/article/circular-design-footwear-industry"
+          target="_blank"
+          rel="noopener noreferrer"
+        >READ THE INTERVIEW ↗</a>
+      </div>
+    </section>
+  </main>
 
   <footer id="contact">
     <span>Elena Cuadrado</span>
@@ -558,3 +482,6 @@
   </footer>
 </body>
 </html>
+
+
+
