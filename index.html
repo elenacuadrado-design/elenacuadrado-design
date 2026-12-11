@@ -44,43 +44,44 @@
        HEADER
     ========================= */
 
-   header {
-  width: 100%;
-  padding: 34px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-}
+    header {
+      width: 100%;
+      padding: 34px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
 
-.logo {
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.7px;
-  white-space: nowrap;
-  flex-shrink: 0;
-  display: inline-block;
-  color: #171717;
-  text-decoration: none;
-}
+    .logo {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: inline-block;
+      color: #171717;
+      text-decoration: none;
+    }
 
-nav {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
 
-nav a {
-  color: #171717;
-  text-decoration: none;
-}
+    nav a {
+      color: #171717;
+      text-decoration: none;
+    }
 
-nav a:hover {
-  color: #244BFF;
-}
+    nav a:hover {
+      color: #244BFF;
+    }
+
     /* =========================
        MAIN INTRO
     ========================= */
@@ -193,6 +194,17 @@ nav a:hover {
 
     .project-02 .project-info {
       width: 50%;
+      margin-top: 25px;
+    }
+
+    .project-03 .project-image {
+      width: 72%;
+      aspect-ratio: 1.5 / 1;
+    }
+
+    .project-03 .project-info {
+      width: 45%;
+      margin-left: 55%;
       margin-top: 25px;
     }
 
@@ -411,14 +423,16 @@ nav a:hover {
       }
 
       .project-01 .project-image,
-      .project-02 .project-image {
+      .project-02 .project-image,
+      .project-03 .project-image {
         width: 100%;
         margin-left: 0;
         aspect-ratio: 1.2 / 1;
       }
 
       .project-01 .project-info,
-      .project-02 .project-info {
+      .project-02 .project-info,
+      .project-03 .project-info {
         width: 100%;
         margin-left: 0;
         margin-top: 20px;
@@ -559,14 +573,14 @@ nav a:hover {
 <body>
 
   <header>
-  <a href="../" class="logo">Elena Cuadrado</a>
+    <a href="../" class="logo">Elena Cuadrado</a>
 
-  <nav aria-label="Main navigation">
-    <a href="../#work">Work</a>
-    <a href="../#about">About</a>
-    <a href="../#contact">Contact</a>
-  </nav>
-</header>
+    <nav aria-label="Main navigation">
+      <a href="../#work">Work</a>
+      <a href="../#about">About</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+  </header>
 
   <main>
 
@@ -587,10 +601,42 @@ nav a:hover {
 
       <p class="section-label">Selected work</p>
 
+      <!-- PROJECT 01: HALOCHROMIC TEXTILES -->
+
       <article class="project project-01">
 
         <div class="project-top">
-          <span class="project-number">01 / DESIGN THROUGH USER RESEARCH</span>
+          <span class="project-number">01 / MATERIAL RESEARCH</span>
+          <span class="project-category">Textile Engineering · Material Innovation</span>
+        </div>
+
+        <a href="/halochromic-textiles/" class="project-image">
+          <img src="halochromic-cover.jpeg" alt="Hal​​ochromic cotton textile showing pH-responsive colour changes">
+        </a>
+
+        <div class="project-info">
+          <h2>
+            <a href="/halochromic-textiles/">Halochromic<br>Textiles</a>
+          </h2>
+
+          <p>
+            Exploring colour-responsive materials for potential
+            applications in women's intimate health.
+          </p>
+
+          <p class="project-meta">
+            Textile engineering · Material research · Functional textiles
+          </p>
+        </div>
+
+      </article>
+
+      <!-- PROJECT 02: UYUNI -->
+
+      <article class="project project-02">
+
+        <div class="project-top">
+          <span class="project-number">02 / DESIGN THROUGH USER RESEARCH</span>
           <span class="project-category">Fashion · Research · Sustainability</span>
         </div>
 
@@ -616,10 +662,12 @@ nav a:hover {
 
       </article>
 
-      <article class="project project-02">
+      <!-- PROJECT 03: EXPERIMENTAL FOOTWEAR -->
+
+      <article class="project project-03">
 
         <div class="project-top">
-          <span class="project-number">02 / DESIGN THROUGH TECHNOLOGICAL EXPLORATION</span>
+          <span class="project-number">03 / DESIGN THROUGH TECHNOLOGICAL EXPLORATION</span>
           <span class="project-category">Footwear · 3D Printing · Material Research</span>
         </div>
 
