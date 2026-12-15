@@ -196,6 +196,44 @@
     }
 
     /* =========================
+       EXPERIMENTATION IMAGES
+    ========================= */
+
+    .section-with-images {
+      margin-bottom: 55px;
+    }
+
+    .experimentation-gallery {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 25px;
+      align-items: start;
+      margin-bottom: 130px;
+    }
+
+    .experimentation-gallery figure {
+      min-width: 0;
+    }
+
+    .experimentation-gallery figure:nth-child(2) {
+      margin-top: 85px;
+    }
+
+    .experimentation-gallery img {
+      width: 100%;
+      height: auto;
+    }
+
+    figcaption {
+      margin-top: 12px;
+      font-size: 10px;
+      line-height: 1.5;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #666;
+    }
+
+    /* =========================
        TESTING
     ========================= */
 
@@ -226,12 +264,33 @@
       padding-top: 3px;
     }
 
+    .testing-image {
+      width: 65%;
+      margin-left: 35%;
+      margin-bottom: 130px;
+    }
+
+    .testing-image img {
+      width: 100%;
+      height: auto;
+    }
+
     /* =========================
        OUTCOME
     ========================= */
 
     .outcome h2 {
       color: #244BFF;
+    }
+
+    .outcome-image {
+      width: 85%;
+      margin-bottom: 100px;
+    }
+
+    .outcome-image img {
+      width: 100%;
+      height: auto;
     }
 
     /* =========================
@@ -276,8 +335,6 @@
 
     @media (max-width: 700px) {
 
-      /* HEADER — SAME AS HOME */
-
       header {
         padding: 25px 6%;
         align-items: flex-start;
@@ -296,8 +353,6 @@
         gap: 22px;
         font-size: 11px;
       }
-
-      /* MAIN */
 
       main {
         padding: 7vh 6% 65px;
@@ -371,6 +426,29 @@
         line-height: 1.65;
       }
 
+      .section-with-images {
+        margin-bottom: 35px;
+      }
+
+      /* EXPERIMENTATION IMAGES */
+
+      .experimentation-gallery {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 75px;
+      }
+
+      .experimentation-gallery figure:nth-child(2) {
+        width: 80%;
+        margin-top: 0;
+        margin-left: 20%;
+      }
+
+      figcaption {
+        font-size: 9px;
+        margin-top: 10px;
+      }
+
       /* TESTING */
 
       .testing-list {
@@ -384,6 +462,19 @@
         font-size: 14px;
       }
 
+      .testing-image {
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 75px;
+      }
+
+      /* OUTCOME */
+
+      .outcome-image {
+        width: 100%;
+        margin-bottom: 65px;
+      }
+
       /* NAVIGATION */
 
       .project-navigation {
@@ -391,7 +482,7 @@
         padding-top: 25px;
       }
 
-      /* FOOTER — SAME AS HOME */
+      /* FOOTER */
 
       footer {
         padding: 30px 6%;
@@ -533,7 +624,7 @@
 
     <!-- 02 / EXPERIMENTATION -->
 
-    <section class="research-section">
+    <section class="research-section section-with-images">
 
       <div>
         <p class="section-label">
@@ -558,9 +649,43 @@
 
     </section>
 
+    <!-- EXPERIMENTATION GALLERY -->
+
+    <div class="experimentation-gallery">
+
+      <figure>
+
+        <img
+          src="01-laboratory.jpg"
+          alt="Experimental textile research in the laboratory"
+          loading="lazy"
+        >
+
+        <figcaption>
+          01 / Laboratory research
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img
+          src="02-experimentation.jpg"
+          alt="Detail of the experimental textile dyeing process"
+          loading="lazy"
+        >
+
+        <figcaption>
+          02 / Material experimentation
+        </figcaption>
+
+      </figure>
+
+    </div>
+
     <!-- 03 / TESTING & CHARACTERISATION -->
 
-    <section class="research-section">
+    <section class="research-section section-with-images">
 
       <div>
         <p class="section-label">
@@ -618,9 +743,25 @@
 
     </section>
 
+    <!-- TESTING IMAGE -->
+
+    <figure class="testing-image">
+
+      <img
+        src="03-testing.jpg"
+        alt="Laboratory testing and characterisation of textile properties"
+        loading="lazy"
+      >
+
+      <figcaption>
+        03 / Material testing and characterisation
+      </figcaption>
+
+    </figure>
+
     <!-- 04 / OUTCOME -->
 
-    <section class="research-section outcome">
+    <section class="research-section outcome section-with-images">
 
       <div>
         <p class="section-label">
@@ -651,6 +792,22 @@
       </div>
 
     </section>
+
+    <!-- OUTCOME IMAGE -->
+
+    <figure class="outcome-image">
+
+      <img
+        src="04-outcome.jpg"
+        alt="Halochromic textile samples resulting from the experimental research"
+        loading="lazy"
+      >
+
+      <figcaption>
+        04 / Resulting textile samples
+      </figcaption>
+
+    </figure>
 
     <!-- BACK TO SELECTED WORK -->
 
