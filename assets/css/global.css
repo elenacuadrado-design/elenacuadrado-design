@@ -1,5 +1,5 @@
 /* ELENA CUADRADO — Global design system
-   Version 1.0 | 2026-12-26
+   Version 1.1 | 2026-12-26
    Reference: approved Home. Project layouts remain local.
    Load before page-specific CSS. Do not override shared components locally.
 */
@@ -157,7 +157,7 @@ body > footer {
 }
 
 /* Keep this preference block after the shared responsive rules.
-   Page-specific motion must also respect this preference. */
+   Important is intentional here: accessibility overrides local motion rules. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -165,9 +165,9 @@ body > footer {
   .project-image img,
   .press-link,
   .back-link {
-    transition: none;
+    transition: none !important;
   }
   .project-image:hover img {
-    transform: none;
+    transform: none !important;
   }
 }
