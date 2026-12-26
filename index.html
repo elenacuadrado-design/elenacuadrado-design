@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="/assets/css/global.css">
 
   <style>
-    /* Page-specific editorial styles. Shared components: global.css v1.0. */
+    /* Page-specific editorial styles. Shared components: global.css v1.2. */
 main {
       padding: 10vh var(--gutter-global) 100px;
     }
@@ -413,6 +413,45 @@ h1 {
         font-size: 34px;
       }
 }
+/* Contact — Home only */
+.contact {
+  padding-top: 55px;
+  border-top: 1px solid rgba(23, 23, 23, 0.2);
+}
+.contact .section-label { color: var(--color-accent); }
+.contact h2 {
+  font-size: clamp(32px, 8vw, 110px);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+.contact h2 span { color: var(--color-accent); }
+.contact-details {
+  margin: 40px 0 0 52%;
+  max-width: 440px;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.contact-details p { margin-bottom: 20px; }
+.contact-details a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 0;
+  color: var(--color-accent);
+  overflow-wrap: anywhere;
+}
+.contact-details a:hover, .contact-details a:focus-visible {
+  text-decoration: underline;
+}
+@media (max-width: 700px) {
+  .contact { padding-top: 35px; }
+  .contact h2 { font-size: clamp(32px, 9.5vw, 66px); }
+  .contact-details { margin: 30px 0 0 15%; }
+}
+@media (max-width: 380px) {
+  .contact-details { margin-left: 10%; }
+}
   </style>
 </head>
 
@@ -585,14 +624,23 @@ h1 {
 
     </section>
 
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <p class="section-label">Contact</p>
+      <h2 id="contact-heading">LET'S WORK<br><span>TOGETHER.</span></h2>
+      <div class="contact-details">
+        <p>Open to collaborations, design projects and research opportunities.</p>
+        <a href="mailto:elenacuadradogomez@gmail.com">elenacuadradogomez@gmail.com <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/elena-cuadrado-moda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
   </main>
 
-  <footer id="contact">
+  <footer>
     <span>Elena Cuadrado</span>
     <span>Design · Research · Experimentation</span>
   </footer>
 
 </body>
 </html>
-
 
