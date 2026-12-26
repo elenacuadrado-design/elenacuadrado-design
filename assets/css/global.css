@@ -1,5 +1,5 @@
 /* ELENA CUADRADO — Global design system
-   Version 1.1 | 2026-12-26
+   Version 1.2 | 2026-12-26
    Reference: approved Home. Project layouts remain local.
    Load before page-specific CSS. Do not override shared components locally.
 */
@@ -92,8 +92,15 @@ body > header nav {
   letter-spacing: 1px;
 }
 body > header nav a {
+  position: relative;
   color: var(--color-text);
   text-decoration: none;
+}
+/* Expand hit area without changing the layout. Adjacent targets retain a gap. */
+body > header nav a::before {
+  content: "";
+  position: absolute;
+  inset: -10px -8px;
 }
 body > header nav a:hover,
 body > header nav a:focus-visible {
